@@ -15,6 +15,51 @@ from odoo.exceptions import ValidationError
 logger = logging.getLogger(__name__)
 
 
+# Canonical fields of ``invoice2data.extract.schema``, used with the releases
+# of the lib that do not ship it yet (< 1.0).
+FALLBACK_FIELDS = frozenset(
+    {
+        "issuer",
+        "vat",
+        "partner_name",
+        "partner_street",
+        "partner_street2",
+        "partner_street3",
+        "partner_city",
+        "partner_zip",
+        "country_code",
+        "state_code",
+        "partner_email",
+        "partner_website",
+        "telephone",
+        "mobile",
+        "partner_ref",
+        "siren",
+        "partner_coc",
+        "company_vat",
+        "amount",
+        "amount_untaxed",
+        "amount_tax",
+        "date",
+        "date_due",
+        "date_start",
+        "date_end",
+        "invoice_number",
+        "currency",
+        "currency_symbol",
+        "bic",
+        "iban",
+        "note",
+        "narration",
+        "payment_reference",
+        "payment_unece_code",
+        "incoterm",
+        "mandate_id",
+        "lines",
+    }
+)
+
+
 def _field_selection(self):
     """Best-effort selection list from the lib's canonical schema.
 
@@ -23,11 +68,11 @@ def _field_selection(self):
     """
     try:
         from invoice2data.extract import schema
+
+        names = schema.INVOICE_FIELDS
     except ImportError:
-        return [("invoice_number", "Invoice Number"), ("date", "Date")]
-    return [
-        (name, name.replace("_", " ").title()) for name in sorted(schema.INVOICE_FIELDS)
-    ]
+        names = FALLBACK_FIELDS
+    return [(name, name.replace("_", " ").title()) for name in sorted(names)]
 
 
 class Invoice2dataTemplateField(models.Model):
@@ -90,17 +135,17 @@ class Invoice2dataTemplateField(models.Model):
                 raise ValidationError(
                     _(
                         "Field '%(field)s' uses parser '%(parser)s' but has "
-                        "no regex set."
+                        "no regex set.",
+                        field=line.name,
+                        parser=line.parser,
                     )
-                    % {"field": line.name, "parser": line.parser}
                 )
             if line.parser == "static" and not line.static_value:
                 raise ValidationError(
                     _(
-                        "Field '%(field)s' uses parser 'static' but has no "
-                        "value set."
+                        "Field '%(field)s' uses parser 'static' but has no value set.",
+                        field=line.name,
                     )
-                    % {"field": line.name}
                 )
 
     def _to_field_dict(self):

@@ -130,6 +130,7 @@
                                     nolabel="1"
                                     widget="text"
                                     class="alert alert-warning"
+                                    role="alert"
                                     attrs="{'invisible': [('last_test_warnings', '=', False)]}"
                                 />
                                 <field

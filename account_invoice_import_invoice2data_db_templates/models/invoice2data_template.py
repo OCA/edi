@@ -178,7 +178,7 @@ class Invoice2dataTemplate(models.Model):
             from invoice2data.extract.loader import read_templates
         except ImportError as exc:
             raise UserError(
-                _("invoice2data is not installed on the server: %s") % exc
+                _("invoice2data is not installed on the server: %s", exc)
             ) from exc
         attachment = self._latest_attachment()
         if not attachment:
@@ -199,7 +199,7 @@ class Invoice2dataTemplate(models.Model):
         else:
             for field in ("amount", "date", "invoice_number", "issuer"):
                 if not result.get(field):
-                    warnings.append(_("Required field missing: %s") % field)
+                    warnings.append(_("Required field missing: %s", field))
         self.last_test_result = json.dumps(result, indent=2, default=str)
         self.last_test_warnings = "\n".join(warnings) if warnings else ""
 
@@ -210,7 +210,7 @@ class Invoice2dataTemplate(models.Model):
             from invoice2data.extract.template_builder import suggested_template
         except ImportError as exc:
             raise UserError(
-                _("invoice2data >= 1.0 is required for Suggest Fields: %s") % exc
+                _("invoice2data >= 1.0 is required for Suggest Fields: %s", exc)
             ) from exc
         attachment = self._latest_attachment()
         if not attachment:

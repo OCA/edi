@@ -46,7 +46,7 @@ class AccountInvoiceImport(models.TransientModel):
                 result = extract_data(fileobj.name, templates=templates)
             except Exception as exc:  # noqa: BLE001
                 raise UserError(
-                    _("PDF Invoice parsing failed. Error message: %s") % exc
+                    _("PDF Invoice parsing failed. Error message: %s", exc)
                 ) from exc
             if not result:
                 result = self._invoice2data_try_tesseract(fileobj.name, templates)
@@ -66,9 +66,7 @@ class AccountInvoiceImport(models.TransientModel):
         )
         if not exclude_built_in:
             templates += read_templates()
-        templates += self.env["invoice2data.template"].get_templates(
-            "purchase_invoice"
-        )
+        templates += self.env["invoice2data.template"].get_templates("purchase_invoice")
         return templates
 
     def _invoice2data_try_tesseract(self, path, templates):
