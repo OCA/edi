@@ -1,6 +1,7 @@
 # © 2016-2017 Akretion (Alexis de Lattre <alexis.delattre@akretion.com>)
 # Copyright 2019 Onestein (<https://www.onestein.eu>)
 # Copyright 2020 Jacques-Etienne Baudoux (BCIM) <je@bcim.be>
+# Copyright 2026 Acysos S.L.
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
 import logging
@@ -10,7 +11,7 @@ from lxml import etree
 
 from odoo import api, models
 from odoo.exceptions import UserError
-from odoo.tools import file_open
+from odoo.tools import file_open, ormcache
 
 logger = logging.getLogger(__name__)
 
@@ -20,11 +21,17 @@ class BaseUbl(models.AbstractModel):
     _description = "Common methods to generate and parse UBL XML files"
 
     @api.model
+    @ormcache("document", "version")
+    def _ubl_get_xml_schema(self, document, version="2.1"):
+        xsd_file = f"base_ubl/data/xsd-{version}/maindoc/UBL-{document}-{version}.xsd"
+        with file_open(xsd_file, "rb") as xsd_stream:
+            xsd_etree_obj = etree.parse(xsd_stream)
+        return etree.XMLSchema(xsd_etree_obj)
+
+    @api.model
     def _ubl_check_xml_schema(self, xml_string, document, version="2.1"):
         """Validate the XML file against the XSD"""
-        xsd_file = f"base_ubl/data/xsd-{version}/maindoc/UBL-{document}-{version}.xsd"
-        xsd_etree_obj = etree.parse(file_open(xsd_file))
-        official_schema = etree.XMLSchema(xsd_etree_obj)
+        official_schema = self._ubl_get_xml_schema(document, version=version)
         try:
             t = etree.parse(BytesIO(xml_string))
             official_schema.assertValid(t)
