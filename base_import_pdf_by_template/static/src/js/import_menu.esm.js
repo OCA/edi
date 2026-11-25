@@ -26,8 +26,8 @@ export class BaseImportPdfSimpleMenu extends Component {
 export const BaseImportPdfSimpleMenuItem = {
     Component: BaseImportPdfSimpleMenu,
     groupNumber: STATIC_ACTIONS_GROUP_NUMBER,
-    isDisplayed: ({config, isSmall}) =>
-        !isSmall &&
+    isDisplayed: ({config, services}) =>
+        !services.ui.isSmall &&
         config.actionType === "ir.actions.act_window" &&
         ["kanban", "list"].includes(config.viewType) &&
         exprToBoolean(config.viewArch.getAttribute("import"), true) &&
