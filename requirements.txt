@@ -1,3 +1,4 @@
-# generated from manifests external_dependencies
-factur-x
-pypdf
+requests<2.26.0
+factur-x==4.2
+saxonche<13
+pypdf>=5.3.0,<7
