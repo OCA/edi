@@ -154,6 +154,7 @@ class TestInvoiceImport(TransactionCase):
                     "BT-153": "Super test product",
                     "BT-129": 2,
                     "BT-146": 50,
+                    "BT-131": 100,
                     "BT-152": 1.0,
                     "BT-151": "S",
                 }
@@ -202,6 +203,7 @@ class TestInvoiceImport(TransactionCase):
                     "BT-153": "Super test product",
                     "BT-129": 2,
                     "BT-146": 50,
+                    "BT-131": 100,
                     "BT-152": 1.0,
                     "BT-151": "S",
                 }
@@ -467,6 +469,7 @@ Nina
                     "BT-126": 1,
                     "BT-129": 2,
                     "BT-146": 50,
+                    "BT-131": 100,
                     "BT-153": "Super test product",
                     "BT-156": "AII-TEST-PRODUCT",
                 }
