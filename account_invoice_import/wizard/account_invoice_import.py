@@ -687,36 +687,74 @@ class AccountInvoiceImport(models.TransientModel):
             else:
                 uom = self.env.ref("uom.product_uom_unit")
         total_bg28 = sum([line["amount"] for line in line_dict.get("BG-28", [])])
-        gross_price_unit = line_dict.get("BT-148", line_dict["BT-146"]) / (
-            line_dict.get("BT-149") or 1
+        total_bg27 = sum([abs(line["amount"]) for line in line_dict.get("BG-27", [])])
+        bt129 = line_dict["BT-129"]
+        bt149 = line_dict.get("BT-149") or 1
+        bt146 = line_dict["BT-146"]
+        total_bt147 = sum(
+            [line.get("BT-147", 0) for line in line_dict.get("BT-147-00", [])]
         )
-        price_unit = gross_price_unit + total_bg28 / (line_dict["BT-129"] or 1)
-        discount = False
-        if line_dict.get("BT-131"):
-            bt131 = line_dict["BT-131"]
+        formulas_ok = True
+        if import_config["invoice_type"] == "out":
+            bt131 = bt146 * bt129 / bt149 + total_bg28 - total_bg27
         else:
-            total_bg27 = sum(
-                [abs(line["amount"]) for line in line_dict.get("BG-27", [])]
-            )
-            bt131 = (
-                line_dict["BT-146"]
-                * line_dict["BT-129"]
-                / (line_dict.get("BT-149") or 1)
-                + total_bg28
-                - total_bg27
-            )
-        discount_prec = import_config["speedy"]["discount_prec"]
-        if price_unit and line_dict["BT-129"]:
-            discount = float_round(
-                100 * (1 - (bt131 / (price_unit * line_dict["BT-129"]))),
-                precision_digits=discount_prec,
-            )
+            bt131 = line_dict["BT-131"]
+            approx_rounding = import_config["invoice_currency"].rounding * 20
+            if line_dict.get("BT-148"):
+                bt148 = line_dict["BT-148"]
+                theoric_bt146 = bt148 - total_bt147
+                if not float_is_zero(
+                    bt146 - theoric_bt146, precision_rounding=approx_rounding
+                ):
+                    formulas_ok = False
+                    msg = (
+                        f"On invoice line {line_ident}, BT-146 ({bt146}) "
+                        f"<> BT-148 ({bt148}) - sum(BT-147) ({total_bt147}). "
+                        f"Falling back to unit price = BT-131 and qty = 1"
+                    )
+                    self._warning_log(import_config, msg)
+            if formulas_ok:
+                theoric_bt131 = bt146 * bt129 / bt149 + total_bg28 - total_bg27
+                if not float_is_zero(
+                    bt131 - theoric_bt131, precision_rounding=approx_rounding
+                ):
+                    formulas_ok = False
+                    msg = (
+                        f"On invoice line {line_ident}, BT-131 ({bt131}) "
+                        f"<> BT-146 ({bt146}) * BT-129 ({bt129}) / BT-149 ({bt149}) "
+                        f"+ sum(BT-141) ({total_bg28}) - sum(BT-136) ({total_bg27}). "
+                        f"Falling back to unit price = BT-131 and qty = 1."
+                    )
+                    self._warning_log(import_config, msg)
+
+        if formulas_ok:
+            quantity = bt129
+            gross_price_unit = line_dict.get("BT-148", bt146) / bt149
+            price_unit = gross_price_unit + total_bg28 / (bt129 or 1)
+            discount = False
+            approx_rounding = import_config["invoice_currency"].rounding * 2
+            if (
+                price_unit
+                and bt129
+                and not float_is_zero(
+                    bt131 - price_unit * bt129, precision_rounding=approx_rounding
+                )
+            ):
+                discount = float_round(
+                    100 * (1 - (bt131 / (price_unit * bt129))),
+                    precision_digits=import_config["speedy"]["discount_prec"],
+                )
+        else:
+            quantity = 1
+            price_unit = bt131
+            discount = False
+
         lvals = {
             "display_type": "product",
             "import_invoice_line_identifier": line_ident,
             "product_id": product and product.id or False,
             "product_uom_id": uom.id,
-            "quantity": line_dict["BT-129"],
+            "quantity": quantity,
             "price_unit": price_unit,
             # TODO add support for tax incl ?
             "discount": discount,
