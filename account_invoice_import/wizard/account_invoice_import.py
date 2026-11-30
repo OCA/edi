@@ -687,8 +687,8 @@ class AccountInvoiceImport(models.TransientModel):
             else:
                 uom = self.env.ref("uom.product_uom_unit")
         total_bg28 = sum([line["amount"] for line in line_dict.get("BG-28", [])])
-        gross_price_unit = line_dict.get("BT-148", line_dict["BT-146"]) / line_dict.get(
-            "BT-149", 1
+        gross_price_unit = line_dict.get("BT-148", line_dict["BT-146"]) / (
+            line_dict.get("BT-149") or 1
         )
         price_unit = gross_price_unit + total_bg28 / (line_dict["BT-129"] or 1)
         discount = False
@@ -699,7 +699,9 @@ class AccountInvoiceImport(models.TransientModel):
                 [abs(line["amount"]) for line in line_dict.get("BG-27", [])]
             )
             bt131 = (
-                line_dict["BT-146"] * line_dict["BT-129"] / line_dict.get("BT-149", 1)
+                line_dict["BT-146"]
+                * line_dict["BT-129"]
+                / (line_dict.get("BT-149") or 1)
                 + total_bg28
                 - total_bg27
             )
