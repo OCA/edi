@@ -153,7 +153,7 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
                                 "account.field_account_move_line__price_unit"
                             ).id,
                             "column": 2,
-                            "pattern": "\[[A-Z\d]+[_|-][A-Z\d]+\] [a-zA-Záí]* [0-9]{1,3} ([0-9]{1,3}.[0-9]{2})",  # noqa: E501
+                            "pattern": "\[[A-Z\d]+[_|-][A-Z\d]+\] [a-zA-Záí ]* [0-9]{1,3} ([0-9]{1,3}.[0-9]{2})",  # noqa: E501
                             "value_type": "variable",
                             "log_distinct_value": True,
                         },
