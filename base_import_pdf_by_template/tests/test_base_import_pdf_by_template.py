@@ -47,7 +47,7 @@ class TestBaseImportPdfByTemplate(BaseCommon):
                         {
                             "related_model": "header",
                             "field_id": cls._field("res.partner", "name").id,
-                            "pattern": r"Partner name:[\n] [\n](.*)",
+                            "pattern": r"Partner name: ([^\n]*)",
                         }
                     ),
                     Command.create(
@@ -65,7 +65,7 @@ class TestBaseImportPdfByTemplate(BaseCommon):
                             "search_field_id": cls._field(
                                 "res.partner.industry", "name"
                             ).id,
-                            "pattern": r"Industry:[\n] [\n](.*)",
+                            "pattern": r"Industry: ([^\n]*)",
                         }
                     ),
                     Command.create(
