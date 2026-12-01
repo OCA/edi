@@ -1,2 +1,1 @@
-from . import account_move
-from . import ir_attachment
+from . import account_document_import_mixin
