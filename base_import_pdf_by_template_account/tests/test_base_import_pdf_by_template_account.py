@@ -21,13 +21,16 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
             login="test-account-user",
             groups="account.group_account_invoice,analytic.group_analytic_accounting",
         )
-        cls.env.user.groups_id += cls.env.ref("analytic.group_analytic_accounting")
+        cls.env.user.group_ids += cls.env.ref("analytic.group_analytic_accounting")
         # Demo data is not consistent, let's set our own template here
         # We define a different auto_detect_pattern in the existing demo template
         # to prevent it from being used.
-        cls.env.ref("base_import_pdf_by_template_account.invoice_tecnativa").write(
-            {"auto_detect_pattern": "custom-pattern"}
+        invoice_tecnativa = cls.env.ref(
+            "base_import_pdf_by_template_account.invoice_tecnativa",
+            raise_if_not_found=False,
         )
+        if invoice_tecnativa:
+            invoice_tecnativa.write({"auto_detect_pattern": "custom-pattern"})
         generic_product = cls.env["product.product"].create(
             {
                 "name": "Test product",
@@ -58,21 +61,19 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
         )
         # We change the values of existing products so that they are not found and
         # make the test "simpler".
-        cls.env.ref("base_import_pdf_by_template_account.product_boligrafo").write(
-            {"seller_ids": [Command.clear()]}
-        )
-        cls.env.ref("base_import_pdf_by_template_account.product_leds").write(
-            {"seller_ids": [Command.clear()]}
-        )
-        cls.env.ref("base_import_pdf_by_template_account.product_plastificadora").write(
-            {"seller_ids": [Command.clear()]}
-        )
-        cls.env.ref("base_import_pdf_by_template_account.product_laminas").write(
-            {"seller_ids": [Command.clear()]}
-        )
-        cls.env.ref("base_import_pdf_by_template_account.product_trituradora").write(
-            {"seller_ids": [Command.clear()]}
-        )
+        for product_xml_id in (
+            "product_boligrafo",
+            "product_leds",
+            "product_plastificadora",
+            "product_laminas",
+            "product_trituradora",
+        ):
+            product = cls.env.ref(
+                f"base_import_pdf_by_template_account.{product_xml_id}",
+                raise_if_not_found=False,
+            )
+            if product:
+                product.write({"seller_ids": [Command.clear()]})
         # pylint: disable=W1401
         cls.template = cls.env["base.import.pdf.template"].create(
             {
@@ -206,7 +207,9 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
         self.assertNotIn("LAMINAS", default_codes)
         self.assertNotIn("TRITURADORA", default_codes)
         self.assertIn("GENERIC", default_codes)
-        self.assertIn("100.25", record.message_ids[-1].body)
+        self.assertTrue(
+            any("100.25" in body for body in record.message_ids.mapped("body"))
+        )
         self.assertEqual(
             record.invoice_line_ids[0].analytic_distribution,
             {str(self.analytic_account.id): 100.0},
@@ -240,10 +243,10 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
             .create({})
         )
         attachment = self._create_ir_attachment("account_invoice_tecnativa.pdf")
-        res = invoice.with_context(from_alias=True)._check_and_decode_attachment(
-            attachment
-        )
-        self.assertEqual(res, {attachment: invoice})
+        attachment.res_model = invoice._name
+        attachment.res_id = invoice.id
+        files_data = invoice._to_files_data(attachment)
+        invoice.with_context(from_alias=True)._extend_with_attachments(files_data)
         self.assertTrue(attachment.exists())
         self.assertEqual(len(invoice.attachment_ids), 1)
         self.assertEqual(attachment, invoice.attachment_ids)
@@ -258,9 +261,9 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
         )
         attachment = self._create_ir_attachment("account_invoice_tecnativa.pdf")
         self.template.unlink()
-        res = invoice.with_context(from_alias=True)._check_and_decode_attachment(
-            attachment
-        )
-        self.assertEqual(res, {attachment: invoice})
+        attachment.res_model = invoice._name
+        attachment.res_id = invoice.id
+        files_data = invoice._to_files_data(attachment)
+        invoice.with_context(from_alias=True)._extend_with_attachments(files_data)
         self.assertTrue(attachment.exists())
         self.assertEqual(len(invoice.invoice_line_ids), 0)

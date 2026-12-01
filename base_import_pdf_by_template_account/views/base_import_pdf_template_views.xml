@@ -25,9 +25,9 @@
         <field
             name="view_ids"
             eval="[
-                (5, 0, 0),
-                (0, 0, {'view_mode': 'list', 'view_id': ref('base_import_pdf_by_template.base_import_pdf_template_view_tree')}),
-                (0, 0, {'view_mode': 'form', 'view_id': ref('base_import_pdf_template_view_form')})
+                Command.clear(),
+                Command.create({'view_mode': 'list', 'view_id': ref('base_import_pdf_by_template.base_import_pdf_template_view_tree')}),
+                Command.create({'view_mode': 'form', 'view_id': ref('base_import_pdf_template_view_form')})
             ]"
         />
         <field name="domain">[('model', '=', 'account.move')]</field>
@@ -38,7 +38,7 @@
     </record>
     <menuitem
         id="menu_base_import_pdf_template_account_move"
-        parent="account.account_management_menu"
+        parent="account.account_invoicing_menu"
         action="base_import_pdf_template_account_move_action"
     />
 </odoo>

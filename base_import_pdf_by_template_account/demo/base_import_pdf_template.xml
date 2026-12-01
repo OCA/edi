@@ -15,83 +15,65 @@
     <record id="partner_tecnativa" model="res.partner">
         <field name="name">Tecnativa</field>
     </record>
-    <record id="supplierinfo_tecnativa_CONS_0001" model="product.supplierinfo">
-        <field name="partner_id" ref="partner_tecnativa" />
-        <field name="product_code">CONS_0001</field>
-    </record>
     <record id="product_rotulador" model="product.product">
         <field name="name">Test Rotulador</field>
         <field name="default_code">ROTULADOR</field>
         <field name="purchase_ok" eval="True" />
-        <field
-            name="seller_ids"
-            eval="[(6, 0, [ref('supplierinfo_tecnativa_CONS_0001')])]"
-        />
     </record>
-    <record id="supplierinfo_tecnativa_CONS_0002" model="product.supplierinfo">
+    <record id="supplierinfo_tecnativa_CONS_0001" model="product.supplierinfo">
+        <field name="product_id" ref="product_rotulador" />
         <field name="partner_id" ref="partner_tecnativa" />
-        <field name="product_code">CONS_0002</field>
+        <field name="product_code">CONS_0001</field>
     </record>
     <record id="product_boligrafo" model="product.product">
         <field name="name">Test Boligrafo</field>
         <field name="default_code">BOLIGRAFO</field>
         <field name="purchase_ok" eval="True" />
-        <field
-            name="seller_ids"
-            eval="[(6, 0, [ref('supplierinfo_tecnativa_CONS_0002')])]"
-        />
     </record>
-    <record id="supplierinfo_tecnativa_FURN_0003" model="product.supplierinfo">
+    <record id="supplierinfo_tecnativa_CONS_0002" model="product.supplierinfo">
+        <field name="product_id" ref="product_boligrafo" />
         <field name="partner_id" ref="partner_tecnativa" />
-        <field name="product_code">FURN_0003</field>
+        <field name="product_code">CONS_0002</field>
     </record>
     <record id="product_leds" model="product.product">
         <field name="name">Test Leds</field>
         <field name="default_code">LEDS</field>
         <field name="purchase_ok" eval="True" />
-        <field
-            name="seller_ids"
-            eval="[(6, 0, [ref('supplierinfo_tecnativa_FURN_0003')])]"
-        />
     </record>
-    <record id="supplierinfo_tecnativa_E_COM10" model="product.supplierinfo">
+    <record id="supplierinfo_tecnativa_FURN_0003" model="product.supplierinfo">
+        <field name="product_id" ref="product_leds" />
         <field name="partner_id" ref="partner_tecnativa" />
-        <field name="product_code">E-COM10</field>
+        <field name="product_code">FURN_0003</field>
     </record>
     <record id="product_plastificadora" model="product.product">
         <field name="name">Test Plastificadora</field>
         <field name="default_code">PLASTIFICADORA</field>
         <field name="purchase_ok" eval="True" />
-        <field
-            name="seller_ids"
-            eval="[(6, 0, [ref('supplierinfo_tecnativa_E_COM10')])]"
-        />
     </record>
-    <record id="supplierinfo_tecnativa_FURN_8621" model="product.supplierinfo">
+    <record id="supplierinfo_tecnativa_E_COM10" model="product.supplierinfo">
+        <field name="product_id" ref="product_plastificadora" />
         <field name="partner_id" ref="partner_tecnativa" />
-        <field name="product_code">FURN_8621</field>
+        <field name="product_code">E-COM10</field>
     </record>
     <record id="product_laminas" model="product.product">
         <field name="name">Test Laminas</field>
         <field name="default_code">LAMINAS</field>
         <field name="purchase_ok" eval="True" />
-        <field
-            name="seller_ids"
-            eval="[(6, 0, [ref('supplierinfo_tecnativa_FURN_8621')])]"
-        />
     </record>
-    <record id="supplierinfo_tecnativa_FURN_7023" model="product.supplierinfo">
+    <record id="supplierinfo_tecnativa_FURN_8621" model="product.supplierinfo">
+        <field name="product_id" ref="product_laminas" />
         <field name="partner_id" ref="partner_tecnativa" />
-        <field name="product_code">FURN_7023</field>
+        <field name="product_code">FURN_8621</field>
     </record>
     <record id="product_trituradora" model="product.product">
         <field name="name">Test Trituradora</field>
         <field name="default_code">TRITURADORA</field>
         <field name="purchase_ok" eval="True" />
-        <field
-            name="seller_ids"
-            eval="[(6, 0, [ref('supplierinfo_tecnativa_FURN_7023')])]"
-        />
+    </record>
+    <record id="supplierinfo_tecnativa_FURN_7023" model="product.supplierinfo">
+        <field name="product_id" ref="product_trituradora" />
+        <field name="partner_id" ref="partner_tecnativa" />
+        <field name="product_code">FURN_7023</field>
     </record>
     <record id="invoice_tecnativa" model="base.import.pdf.template">
         <field name="name">Invoices Tecnativa</field>
@@ -137,7 +119,10 @@
             name="search_subfield_id"
             ref="product.field_product_supplierinfo__product_code"
         />
-        <!-- <field name="default_value">product.product,cls.env.ref('base_import_pdf_by_template_account.generic_product').id</field>     -->
+        <field
+            name="default_value"
+            eval="'product.product,%s' % ref('base_import_pdf_by_template_account.generic_product')"
+        />
     </record>
     <record id="invoice_tecnativa_line_quantity" model="base.import.pdf.template.line">
         <field name="template_id" ref="invoice_tecnativa" />
@@ -172,6 +157,9 @@
         />
         <field name="sequence">3</field>
         <field name="value_type">fixed</field>
-        <!--<field name="fixed_value_text">{"cls.env.ref('base_import_pdf_by_template_account.analytic_account_tecnativa').id": 100.0}</field>!-->
+        <field
+            name="fixed_value_text"
+            eval="'{&quot;%s&quot;: 100.0}' % ref('base_import_pdf_by_template_account.analytic_account_tecnativa')"
+        />
     </record>
 </odoo>
