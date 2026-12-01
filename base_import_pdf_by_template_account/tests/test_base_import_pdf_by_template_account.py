@@ -74,9 +74,7 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
             {"seller_ids": [Command.clear()]}
         )
         # pylint: disable=W1401
-        cls.template = cls.env[
-            "base.import.pdf.template"
-        ].create(
+        cls.template = cls.env["base.import.pdf.template"].create(
             {
                 "name": "Invoices Tecnativa",
                 "model_id": cls.env.ref("account.model_account_move").id,
@@ -159,7 +157,7 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
                             ).id,
                             "value_type": "fixed",
                             "fixed_value_text": (
-                                f'{{"{cls.analytic_account.id}": ' "100.0}"
+                                f'{{"{cls.analytic_account.id}": 100.0}}'
                             ),
                         },
                     ),
