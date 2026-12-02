@@ -97,8 +97,34 @@ msgid "%w - Day of the week number [0(Sunday),6]."
 msgstr "%w - Numero del giorno della settimana [0(Domenica),6]."
 
 #. module: base_import_pdf_by_template
+#: model_terms:ir.ui.view,arch_db:base_import_pdf_by_template.base_import_pdf_template_line_view_form
 msgid "%y - Year without century [00,99]."
 msgstr "%y - Anno senza secolo [00,99]."
+
+#. module: base_import_pdf_by_template
+#: model_terms:ir.ui.view,arch_db:base_import_pdf_by_template.base_import_pdf_template_line_view_form
+msgid "1. %b, %B         ==&gt; Dec, December"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#: model_terms:ir.ui.view,arch_db:base_import_pdf_by_template.base_import_pdf_template_line_view_form
+msgid "2. %a ,%A         ==&gt; Fri, Friday"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#: model_terms:ir.ui.view,arch_db:base_import_pdf_by_template.base_import_pdf_template_line_view_form
+msgid "3. %y, %Y         ==&gt; 08, 2008"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#: model_terms:ir.ui.view,arch_db:base_import_pdf_by_template.base_import_pdf_template_line_view_form
+msgid "4. %d, %m         ==&gt; 05, 12"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#: model_terms:ir.ui.view,arch_db:base_import_pdf_by_template.base_import_pdf_template_line_view_form
+msgid "5. %H:%M:%S      ==&gt; 18:25:20"
+msgstr ""
 
 #. module: base_import_pdf_by_template
 #: model_terms:ir.ui.view,arch_db:base_import_pdf_by_template.base_import_pdf_template_line_view_form
@@ -264,6 +290,8 @@ msgstr "Valore predefinito"
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_base_import_pdf_template__display_name
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_base_import_pdf_template_line__display_name
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_base_import_pdf_template_line_mapped__display_name
+#: model:ir.model.fields,field_description:base_import_pdf_by_template.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_mixin__display_name
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_preview__display_name
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_upload__display_name
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_upload_line__display_name
@@ -430,6 +458,8 @@ msgstr "Valori intestazione"
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_base_import_pdf_template__id
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_base_import_pdf_template_line__id
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_base_import_pdf_template_line_mapped__id
+#: model:ir.model.fields,field_description:base_import_pdf_by_template.field_mail_thread__id
+#: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_mixin__id
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_preview__id
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_upload__id
 #: model:ir.model.fields,field_description:base_import_pdf_by_template.field_wizard_base_import_pdf_upload_line__id
@@ -571,11 +601,9 @@ msgstr "Nome"
 #. odoo-python
 #: code:addons/base_import_pdf_by_template/wizards/wizard_base_import_pdf_upload.py:0
 msgid ""
-"No template has been auto-detected from %s, it may be necessary to create a "
-"new one."
+"No template has been auto-detected from %(file_name)s, it may be necessary "
+"to create a new one."
 msgstr ""
-"Nessun modello è stato rilevato automaticamente da %s, potrebbe essere "
-"necessario crearne uno nuovo."
 
 #. module: base_import_pdf_by_template
 #. odoo-python
@@ -802,6 +830,43 @@ msgstr "Procedura guidata caricamento importazione base PDF"
 #: model:ir.model,name:base_import_pdf_by_template.model_wizard_base_import_pdf_upload_line
 msgid "Wizard Base Import Pdf upload Line"
 msgstr "Procedura guidata caricamento riga importazione base PDF"
+
+#. module: base_import_pdf_by_template
+#. odoo-python
+#: code:addons/base_import_pdf_by_template/models/base_import_pdf_template.py:0
+msgid "comma"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#. odoo-python
+#: code:addons/base_import_pdf_by_template/models/base_import_pdf_template.py:0
+msgid "dot"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#. odoo-python
+#: code:addons/base_import_pdf_by_template/models/base_import_pdf_template.py:0
+msgid "lines"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#. odoo-python
+#: code:addons/base_import_pdf_by_template/models/base_import_pdf_template.py:0
+msgid "space"
+msgstr ""
+
+#. module: base_import_pdf_by_template
+#. odoo-python
+#: code:addons/base_import_pdf_by_template/models/base_import_pdf_template.py:0
+msgid "variable"
+msgstr ""
+
+#~ msgid ""
+#~ "No template has been auto-detected from %s, it may be necessary to create "
+#~ "a new one."
+#~ msgstr ""
+#~ "Nessun modello è stato rilevato automaticamente da %s, potrebbe essere "
+#~ "necessario crearne uno nuovo."
 
 #~ msgid "B dd, YY"
 #~ msgstr "B dd, YY"
