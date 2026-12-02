@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_base_import_pdf_template_account_manager,All Base Import Pdf Templates (account_manager),base.import.pdf.template,account.group_account_manager,crud,"[('model', '=', 'account.move')]"
+access_base_import_pdf_template_line_account_manager,All Base Import Pdf Template lines (account_manager),base.import.pdf.template.line,account.group_account_manager,crud,"[('template_id.model', '=', 'account.move')]"
+access_base_import_pdf_template_line_mapped_account_manager,All Base Import Pdf Template line mapped (account_manager),base.import.pdf.template.line.mapped,account.group_account_manager,crud,"[('parent_id.template_id.model', '=', 'account.move')]"
+access_wizard_base_import_pdf_preview_account_manager,Wizard Base Import Pdf Preview (account_manager),wizard.base.import.pdf.preview,account.group_account_manager,crud,
