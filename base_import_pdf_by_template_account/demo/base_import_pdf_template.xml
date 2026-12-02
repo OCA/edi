@@ -82,7 +82,7 @@
             name="child_field_id"
             ref="account.field_account_move__invoice_line_ids"
         />
-        <field name="auto_detect_pattern">(B87530432)</field>
+        <field name="auto_detect_pattern">(B 8 7 5 3 0 4 3 2)</field>
     </record>
     <record
         id="invoice_tecnativa_line_partner_id"
