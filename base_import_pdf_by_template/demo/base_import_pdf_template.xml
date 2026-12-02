@@ -16,7 +16,7 @@
         <field name="template_id" ref="demo_base_import_pdf_template_res_partner" />
         <field name="related_model">header</field>
         <field name="field_id" ref="base.field_res_partner__name" />
-        <field name="pattern">Partner name:[\n] [\n](.*)</field>
+        <field name="pattern">Partner name: ([^\n]*)</field>
     </record>
     <record
         id="demo_base_import_pdf_template_res_partner_header_02"
@@ -36,7 +36,7 @@
         <field name="related_model">header</field>
         <field name="field_id" ref="base.field_res_partner__industry_id" />
         <field name="search_field_id" ref="base.field_res_partner_industry__name" />
-        <field name="pattern">Industry:[\n] [\n](.*)</field>
+        <field name="pattern">Industry: ([^\n]*)</field>
     </record>
     <record
         id="demo_base_import_pdf_template_res_partner_header_04"
