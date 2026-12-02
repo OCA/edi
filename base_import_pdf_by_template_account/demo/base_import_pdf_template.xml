@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo noupdate="1">
     <record id="generic_product" model="product.product">
         <field name="name">Test Generic Product</field>
@@ -111,7 +111,7 @@
         <field name="template_id" ref="invoice_tecnativa" />
         <field name="related_model">lines</field>
         <field name="field_id" ref="account.field_account_move_line__product_id" />
-        <field name="sequence">0</field>
+        <field name="sequence" eval="0" />
         <field name="pattern">\[([A-Z\d]+[_-][A-Z\d]+)\]</field>
         <field name="value_type">variable</field>
         <field name="search_field_id" ref="product.field_product_product__seller_ids" />
@@ -125,7 +125,7 @@
         <field name="template_id" ref="invoice_tecnativa" />
         <field name="related_model">lines</field>
         <field name="field_id" ref="account.field_account_move_line__quantity" />
-        <field name="sequence">1</field>
+        <field name="sequence" eval="1" />
         <field
             name="pattern"
         >\[[A-Z\d]+[_-][A-Z\d]+\](?:\s+[a-zA-ZáéíóúÁÉÍÓÚñÑ]+)+\s+(\d+(?:[.,]\d+)?)</field>
@@ -135,7 +135,7 @@
         <field name="template_id" ref="invoice_tecnativa" />
         <field name="related_model">lines</field>
         <field name="field_id" ref="account.field_account_move_line__price_unit" />
-        <field name="sequence">2</field>
+        <field name="sequence" eval="2" />
         <field
             name="pattern"
         >\[[A-Z\d]+[_-][A-Z\d]+\](?:\s+[a-zA-ZáéíóúÁÉÍÓÚñÑ]+)+\s+\d+(?:[.,]\d+)?\s+(\d+\.\d{2})</field>
@@ -152,7 +152,7 @@
             name="field_id"
             ref="account.field_account_move_line__analytic_distribution"
         />
-        <field name="sequence">3</field>
+        <field name="sequence" eval="3" />
         <field name="value_type">fixed</field>
         <!--<field name="fixed_value_text">{"cls.env.ref('base_import_pdf_by_template_account.analytic_account_tecnativa').id": 100.0}</field>!-->
     </record>
