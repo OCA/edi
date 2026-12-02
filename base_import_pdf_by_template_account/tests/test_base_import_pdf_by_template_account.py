@@ -1,7 +1,6 @@
-# Copyright 2024-2025 Tecnativa - Víctor Martínez
+# Copyright 2024-2026 Tecnativa - Víctor Martínez
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from base64 import b64encode
 from os import path
 
 from odoo import Command
@@ -13,6 +12,8 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestBaseImportPdfByTemplateAccount(BaseCommon):
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -174,14 +175,13 @@ class TestBaseImportPdfByTemplateAccount(BaseCommon):
         filename = "data/" + filename
         mode = "rt" if encoding else "rb"
         with open(path.join(path.dirname(__file__), filename), mode) as file:
-            data = file.read()
-            return b64encode(data)
+            return file.read()
 
     def _create_ir_attachment(self, filename):
         return self.env["ir.attachment"].create(
             {
                 "name": filename,
-                "datas": self._data_file(filename),
+                "raw": self._data_file(filename),
             }
         )
 
