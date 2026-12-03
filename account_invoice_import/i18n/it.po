@@ -19,6 +19,12 @@ msgstr ""
 #. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+msgid "%(attrib_name)s: %(attrib_value)s"
+msgstr ""
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "%s vendor bill(s) created"
 msgstr "%s fatture fornitore create"
 
@@ -135,6 +141,12 @@ msgstr ""
 #. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+msgid "Barcode: %s"
+msgstr ""
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Base:"
 msgstr "Base:"
 
@@ -143,6 +155,12 @@ msgstr "Base:"
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Base: %s"
 msgstr "Imponibile: %s"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+msgid "Buyer's Product Code: %s"
+msgstr ""
 
 #. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
@@ -576,6 +594,18 @@ msgstr "Imposta non IVA con codice '%s' (non in UNTDID 5153)"
 #. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+msgid "Note (%(note_categ)s): %(note_content)s"
+msgstr ""
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+msgid "Note:"
+msgstr ""
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Notes extracted from the electronic invoice:"
 msgstr "Note estratte dalla fattura elettronica:"
 
@@ -695,6 +725,12 @@ msgstr ""
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Price unit w/o extra charges:"
 msgstr "Prezzo unitario senza costo extra:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+msgid "Product Code: %s"
+msgstr ""
 
 #. module: account_invoice_import
 #. odoo-python
