@@ -1371,8 +1371,7 @@ class AccountInvoiceImport(models.TransientModel):
         if import_config["invoice_type"] not in ("out", "in"):
             raise UserError(
                 self.env._(
-                    "Wrong value for 'invoice_type' key in "
-                    "import configuration (%s)",
+                    "Wrong value for 'invoice_type' key in import configuration (%s)",
                     import_config["invoice_type"],
                 )
             )
@@ -1869,10 +1868,7 @@ class AccountInvoiceImport(models.TransientModel):
         message content allows it.
         """
         logger.info(
-            "New email received. "
-            "Date: %s, Message ID: %s. "
-            "Executing "
-            "with user ID %d",
+            "New email received. Date: %s, Message ID: %s. Executing with user ID %d",
             msg_dict.get("date"),
             msg_dict.get("message_id"),
             self.env.user.id,
