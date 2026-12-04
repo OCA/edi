@@ -22,7 +22,7 @@ from odoo.exceptions import UserError
 from odoo.tools import config, float_is_zero, float_round
 from odoo.tools.misc import format_amount, formatLang
 
-from odoo.addons.base.models.res_bank import sanitize_account_number
+from odoo.addons.base.models.res_partner_bank import sanitize_account_number
 
 logger = logging.getLogger(__name__)
 
@@ -88,7 +88,7 @@ class AccountInvoiceImport(models.TransientModel):
                 date_as="date",
                 bytes_as="bytes",
             )
-        except Exception as err:
+        except Exception as err:  # noqa: BLE001
             logger.info(
                 f"The factur-x lib wasn't able to parse this XML file. Error: {err}"
             )
@@ -112,7 +112,7 @@ class AccountInvoiceImport(models.TransientModel):
             ):
                 try:
                     xml_root = etree.fromstring(attach_obj.content)
-                except Exception as err:
+                except Exception as err:  # noqa: BLE001
                     logger.warning(
                         "Attachment '%s' is not a valid XML file. Error: %s",
                         filename,
@@ -375,11 +375,9 @@ class AccountInvoiceImport(models.TransientModel):
                 )
                 vals["invoice_line_ids"].append(Command.create(lvals))
             # BG-20 = global allowances / BG-21 = global charges
-            bg20_line = 0
-            for allowance_dict in parsed_inv.get("BG-20") or []:
-                bg20_line += 1
+            for bg20_line, allowance_dict in enumerate(parsed_inv.get("BG-20") or []):
                 lvals = self._prepare_line_vals_bg20(
-                    f"BG-20-{bg20_line}",
+                    f"BG-20-{bg20_line + 1}",
                     allowance_dict,
                     parsed_inv,
                     import_config,
@@ -387,11 +385,9 @@ class AccountInvoiceImport(models.TransientModel):
                 )
                 if lvals["price_unit"]:
                     vals["invoice_line_ids"].append(Command.create(lvals))
-            bg21_line = 0
-            for charge_dict in parsed_inv.get("BG-21") or []:
-                bg21_line += 1
+            for bg21_line, charge_dict in enumerate(parsed_inv.get("BG-21") or []):
                 lvals = self._prepare_line_vals_bg21(
-                    f"BG-21-{bg21_line}",
+                    f"BG-21-{bg21_line + 1}",
                     charge_dict,
                     parsed_inv,
                     import_config,
@@ -403,11 +399,9 @@ class AccountInvoiceImport(models.TransientModel):
             parsed_inv.get("BG-23")
             and import_config.get("shrink_lines") == "per_vat_rate"
         ):
-            line_nr = 0
-            for vatline_dict in parsed_inv["BG-23"]:
-                line_nr += 1
+            for line_nr, vatline_dict in enumerate(parsed_inv["BG-23"]):
                 lvals = self._prepare_line_vals_bg23(
-                    str(line_nr), vatline_dict, parsed_inv, import_config, vals
+                    str(line_nr + 1), vatline_dict, parsed_inv, import_config, vals
                 )
                 vals["invoice_line_ids"].append(Command.create(lvals))
         else:
@@ -600,15 +594,15 @@ class AccountInvoiceImport(models.TransientModel):
         self, lvals, parsed_inv, import_config
     ):
         # We only set global start/end dates if it hasn't already been set at line-level
-        if import_config["start_end_dates_installed"]:
-            if (
-                not lvals.get("start_date")
-                and not lvals.get("end_date")
-                and parsed_inv.get("BT-73")
-                and parsed_inv.get("BT-74")
-            ):
-                lvals["start_date"] = parsed_inv["BT-73"]
-                lvals["end_date"] = parsed_inv["BT-74"]
+        if (
+            import_config["start_end_dates_installed"]
+            and not lvals.get("start_date")
+            and not lvals.get("end_date")
+            and parsed_inv.get("BT-73")
+            and parsed_inv.get("BT-74")
+        ):
+            lvals["start_date"] = parsed_inv["BT-73"]
+            lvals["end_date"] = parsed_inv["BT-74"]
 
     def _prepare_layout_line_vals_bg25(
         self, line_dict, parsed_inv, import_config, vals
@@ -1000,7 +994,7 @@ class AccountInvoiceImport(models.TransientModel):
         vat_tax = self._match_vat_tax_common(
             common_dict["line_ident"],
             common_dict["vat_category_code"],
-            int(round(common_dict.get("vat_rate", 0) * 100)),
+            round(common_dict.get("vat_rate", 0) * 100),
             parsed_inv,
             import_config,
         )
@@ -1035,7 +1029,7 @@ class AccountInvoiceImport(models.TransientModel):
         if filetype and filetype[0] in ["application/xml", "text/xml"]:
             try:
                 xml_root = etree.fromstring(invoice_file_bin)
-            except Exception as err:
+            except Exception as err:  # noqa: BLE001
                 raise UserError(
                     self.env._(
                         "The XML file '%(filename)s' is not XML-compliant. "
@@ -1259,7 +1253,7 @@ class AccountInvoiceImport(models.TransientModel):
             .with_context(active_test=False)
             .search_read([], ["name"])
         }
-        all_countries = self.env["res.country"].search_read([], ["code"])
+        all_countries = self.env["res.country"].search_read([], ["code"])  # pylint: disable=no-search-all
         country_code2id = {cou["code"]: cou["id"] for cou in all_countries}
         country_id2code = {cou["id"]: cou["code"] for cou in all_countries}
         installed_langs = [
@@ -1404,14 +1398,14 @@ class AccountInvoiceImport(models.TransientModel):
             ("type_tax_use", "=", type_tax_use),
             ("company_id", "=", company.id),
             ("unece_type_code", "=", "VAT"),
-            ("unece_categ_code", "!=", False),
+            ("ubl_cii_tax_category_code", "!=", False),
             ("price_include", "=", False),
             ("amount_type", "=", "percent"),
         ]
         vat_tax2rec = {
             (
-                tax.unece_categ_code,
-                int(round(tax.amount * 100)),
+                tax.ubl_cii_tax_category_code,
+                round(tax.amount * 100),
                 tax.tax_exigibility,
             ): tax
             for tax in self.env["account.tax"].search(tax_domain, order="amount desc")
@@ -1511,7 +1505,9 @@ class AccountInvoiceImport(models.TransientModel):
                 "debug_disable_company_check": self.debug_disable_company_check,
             }
             self._update_import_config(import_config, speedy)
-            parsed_inv = self.parse_invoice(attach.raw, attach.name, import_config)
+            parsed_inv = self.parse_invoice(
+                attach.raw.content, attach.name, import_config
+            )
             invoice = self.create_invoice(parsed_inv, import_config)
             if invoice:
                 invoice_ids.append(invoice.id)
@@ -1736,7 +1732,7 @@ class AccountInvoiceImport(models.TransientModel):
             "move_id": iline.move_id.id,
             "display_type": "product",
             "account_id": iline.account_id.id,
-            "name": self.env._("Adjustment on %s") % iline.name,
+            "name": self.env._("Adjustment on %s", iline.name),
             "quantity": 1,
             "price_unit": diff_amount,
             "tax_ids": [Command.set(iline.tax_ids.ids)],
@@ -1885,7 +1881,7 @@ class AccountInvoiceImport(models.TransientModel):
         # and, in multi-company environnement, differentiate the company
         # per destination email address
         company_id = False
-        all_companies = self.env["res.company"].search_read(
+        all_companies = self.env["res.company"].search_read(  # pylint: disable=no-search-all
             [], ["invoice_import_email"]
         )
         if len(all_companies) > 1:  # multi-company setup
@@ -1912,7 +1908,6 @@ class AccountInvoiceImport(models.TransientModel):
         else:  # mono-company setup
             company_id = all_companies[0]["id"]
 
-        self = self.with_company(company_id)
         if msg_dict.get("attachments"):
             i = 0
             for attach in msg_dict["attachments"]:
@@ -1950,7 +1945,6 @@ class AccountInvoiceImport(models.TransientModel):
                     subject=msg_dict.get("subject")
                     and html.escape(msg_dict["subject"]),
                 )
-                company = self.env
                 import_config = {
                     "company_id": company_id,
                     "email_from": msg_dict.get("email_from"),
@@ -1967,7 +1961,7 @@ class AccountInvoiceImport(models.TransientModel):
                         f"Invoice ID {invoice.id} created from "
                         f"email attachment {filename}."
                     )
-                except Exception as err:
+                except UserError as err:
                     logger.error(
                         f"Failed to import invoice from mail attachment {filename}. "
                         f"Error: {err}"
@@ -2181,7 +2175,7 @@ class AccountInvoiceImport(models.TransientModel):
     def _match_vat_tax_bg25(self, line_dict, parsed_inv, import_config):
         vat_categ_code = line_dict.get("BT-151")
         vat_rate_int = (
-            line_dict.get("BT-152") and int(round(line_dict["BT-152"] * 100)) or False
+            line_dict.get("BT-152") and round(line_dict["BT-152"] * 100) or False
         )
         line_ident = line_dict["BT-126"]
         return self._match_vat_tax_common(
@@ -2193,7 +2187,7 @@ class AccountInvoiceImport(models.TransientModel):
         vat_categ_code = vat_line_dict.get("BT-118")
         vat_rate_int = (
             vat_line_dict.get("BT-119")
-            and int(round(vat_line_dict["BT-119"] * 100))
+            and round(vat_line_dict["BT-119"] * 100)
             or False
         )
         return self._match_vat_tax_common(
@@ -2360,7 +2354,7 @@ class AccountInvoiceImport(models.TransientModel):
         try:
             locale = Locale.parse(f"und_{country_code.upper()}")
             country_lang_code = locale.language
-        except Exception as err:
+        except Exception as err:  # noqa: BLE001
             msg = f"Failed to get lang from country code '{country_code}': Error: {err}"
             self._warning_log(import_config, msg)
             return False

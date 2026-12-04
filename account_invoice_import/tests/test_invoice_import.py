@@ -59,8 +59,8 @@ class TestInvoiceImport(TransactionCase):
             "type_tax_use": "purchase",
             "amount": 1,
             "amount_type": "percent",
-            "unece_type_id": cls.env.ref("account_tax_unece.tax_type_vat").id,
-            "unece_categ_id": cls.env.ref("account_tax_unece.tax_categ_s").id,
+            "unece_type_code": "VAT",
+            "ubl_cii_tax_category_code": "S",
             "company_id": cls.company.id,
         }
         cls.purchase_tax = cls.env["account.tax"].create(purchase_tax_vals)
@@ -295,6 +295,7 @@ Nina
             with mock_parse as mocked:
                 mocked_msg = {
                     "to": "project-discussion@example.com",
+                    "recipients_cc": "",
                     "email_from": "Nina Marton <nina@example.com>",
                     "message_id": "<v0214040cad6a13935723@foo.com>",
                     "references": "",
@@ -309,11 +310,15 @@ Nina
                     mail_channel_noautofollow=True
                 ).message_process("account.invoice.import", self._fake_email)
             expected_msgs = (
-                f"New email received. "
-                f"Date: {mocked_msg['date']}, Message ID: {mocked_msg['message_id']}. "
-                f"Executing with user ID {self.env.user.id}",
-                f"Matched message {mocked_msg['message_id']}: "
-                f"importing invoices in company ID {comp.id}",
+                (
+                    f"New email received. Date: {mocked_msg['date']}, Message ID: "
+                    f"{mocked_msg['message_id']}. "
+                    f"Executing with user ID {self.env.user.id}"
+                ),
+                (
+                    f"Matched message {mocked_msg['message_id']}: "
+                    f"importing invoices in company ID {comp.id}"
+                ),
                 "The email has no attachments, skipped.",
             )
             for msg in expected_msgs:
@@ -430,10 +435,7 @@ Nina
                 "company_ids": [Command.set([self.company.id])],
             }
         )
-        dest_tax = self.purchase_tax.copy(
-            {"name": "Test 0% VAT", "description": "ZZ-VAT-buy-0.0", "amount": 0}
-        )
-        self.env["account.fiscal.position"].create(
+        be_fp = self.env["account.fiscal.position"].create(
             {
                 "name": "AII Belgium",
                 "company_id": self.company.id,
@@ -448,14 +450,15 @@ Nina
                         }
                     )
                 ],
-                "tax_ids": [
-                    Command.create(
-                        {
-                            "tax_src_id": self.purchase_tax.id,
-                            "tax_dest_id": dest_tax.id,
-                        }
-                    )
-                ],
+            }
+        )
+        dest_tax = self.purchase_tax.copy(
+            {"name": "Test 0% VAT", "description": "ZZ-VAT-buy-0.0", "amount": 0}
+        )
+        dest_tax.write(
+            {
+                "fiscal_position_ids": [Command.set([be_fp.id])],
+                "original_tax_ids": [Command.set([self.purchase_tax.id])],
             }
         )
         parsed_inv = {

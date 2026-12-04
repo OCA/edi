@@ -9,7 +9,7 @@
         <field name="model">res.partner</field>
         <field name="inherit_id" ref="account.view_partner_property_form" />
         <field name="arch" type="xml">
-            <group name="accounting_entries" position="after">
+            <group name="general" position="after">
                 <group
                     name="invoice_import_config"
                     string="Vendor Bills Import"

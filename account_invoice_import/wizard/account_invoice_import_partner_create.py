@@ -73,6 +73,16 @@ class AccountInvoiceImportPartnerCreate(models.TransientModel):
         ctx = {
             f"default_{key}": value for key, value in self.import_partner_data.items()
         }
+        # if, for some countries, the field names defined in the localisation don't
+        # comply with the naming convention "l10n_<key_of_additional_identifiers>",
+        # we'll need a mapping which will be inherited in localization modules
+        additional_identifiers = {
+            key[5:].upper(): value
+            for key, value in self.import_partner_data.items()
+            if key.startswith("l10n_")
+        }
+        if additional_identifiers:
+            ctx["default_additional_identifiers"] = additional_identifiers
         ctx["default_invoice_import_move_id"] = self.move_id.id
         action = {
             "type": "ir.actions.act_window",

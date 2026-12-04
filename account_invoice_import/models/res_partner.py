@@ -20,8 +20,7 @@ class ResPartner(models.Model):
         "account.account",
         company_dependent=True,
         string="Default Expense Account",
-        domain="[('deprecated', '=', False), "
-        "('company_ids', 'in', current_company_id)]",
+        domain="[('company_ids', 'in', current_company_id)]",
         help="The account configured here will be updated by the mapping of the "
         "fiscal position.",
     )

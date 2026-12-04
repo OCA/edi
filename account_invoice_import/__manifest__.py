@@ -4,7 +4,7 @@
 
 {
     "name": "Account Invoice Import",
-    "version": "18.0.2.4.0",
+    "version": "20.0.1.0.0",
     "category": "Accounting & Finance",
     "license": "AGPL-3",
     "summary": "Import supplier invoices/refunds as PDF or XML files",
@@ -12,11 +12,7 @@
     "maintainers": ["alexis-via"],
     "website": "https://github.com/OCA/edi",
     "depends": [
-        "account",
-        "base_iban",
-        "account_tax_unece",
-        "account_payment_unece",
-        "uom_unece",
+        "account_edi_ubl_cii_unece",
     ],
     # account_invoice_import_ubl and account_invoice_import_facturx
     # should be uninstalled now. But, in order to ease the
@@ -25,7 +21,7 @@
     # "excludes": ["account_invoice_import_ubl", "account_invoice_import_facturx"],
     "external_dependencies": {"python": ["factur-x>=7.10"]},
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "views/res_config_settings.xml",
         "wizard/account_invoice_import_view.xml",
         "wizard/account_invoice_import_partner_create_view.xml",

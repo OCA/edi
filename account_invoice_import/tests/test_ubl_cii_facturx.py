@@ -7,12 +7,14 @@ from odoo import Command, fields
 from odoo.tests.common import TransactionCase
 from odoo.tools import file_open, mute_logger
 
+from odoo.addons.base.tests.common import DISABLED_MAIL_CREATE_CONTEXT
+
 
 class TestFacturx(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.env = cls.env(context=dict(cls.env.context, tracking_disable=True))
+        cls.env = cls.env["base"].with_context(**DISABLED_MAIL_CREATE_CONTEXT).env
         cls.company = cls.env.ref("base.main_company")
         adjustment_credit_account_id = (
             cls.env["account.account"]
@@ -69,7 +71,7 @@ class TestFacturx(TransactionCase):
                     ("amount", ">", rate - 0.01),
                     ("amount", "<", rate + 0.01),
                     ("unece_type_code", "=", "VAT"),
-                    ("unece_categ_code", "=", categ),
+                    ("ubl_cii_tax_category_code", "=", categ),
                 ],
                 limit=1,
             )
@@ -81,12 +83,8 @@ class TestFacturx(TransactionCase):
                         "type_tax_use": "purchase",
                         "amount_type": "percent",
                         "amount": rate,
-                        "unece_type_id": cls.env.ref(
-                            "account_tax_unece.tax_type_vat"
-                        ).id,
-                        "unece_categ_id": cls.env.ref(
-                            f"account_tax_unece.tax_categ_{categ.lower()}"
-                        ).id,
+                        "unece_type_code": "VAT",
+                        "ubl_cii_tax_category_code": categ,
                     }
                 )
         cls.purchase_tax = cls.env["account.tax"].search(
@@ -96,7 +94,7 @@ class TestFacturx(TransactionCase):
                 ("amount_type", "=", "percent"),
                 ("amount", ">", 14),
                 ("unece_type_code", "=", "VAT"),
-                ("unece_categ_code", "=", "S"),
+                ("ubl_cii_tax_category_code", "=", "S"),
             ],
             limit=1,
         )
