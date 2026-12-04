@@ -3,6 +3,7 @@ dateparser
 dotty-dict
 factur-x
 factur-x>=7.10
+invoice2data
 ovh
 phonenumbers
 pydifact
