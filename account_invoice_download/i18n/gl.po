@@ -1,0 +1,460 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_invoice_download
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-05-23 15:40+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.15.2\n"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+msgid "<span string=\" days\" class=\"oe_inline\"/>"
+msgstr "<span string=\" days\" class=\"oe_inline\"/>"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_search
+msgid "Archived"
+msgstr "Arquivado"
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_config__method__auto
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_search
+msgid "Automatic"
+msgstr "Automático"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__backend
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__backend
+msgid "Backend"
+msgstr "Servidor"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__backward_days
+msgid "Backward Days"
+msgstr "Días Atrasados"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,help:account_invoice_download.field_account_invoice_download_config__backward_days
+msgid ""
+"By default, Odoo will download all invoices that are after the last download "
+"date. But it may happen that invoices are available online for download "
+"several days after their generation. So, if you set this parameter to 5, "
+"Odoo will download all invoices that are after the last download date minus "
+"5 days."
+msgstr ""
+"Por defecto, Odoo descargará todas as facturas que sexan posteriores á "
+"última data de descarga. Pero pode suceder que as facturas estean "
+"dispoñibles en liña para descarga varios días despois da súa xeración. Por "
+"tanto, se establece este parámetro a 5, Odoo descargará todas as facturas "
+"que son posteriores á última data de descarga menos 5 días."
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_credentials_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__company_id
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: account_invoice_download
+#: model:ir.model,name:account_invoice_download.model_account_invoice_download_config
+msgid "Configuration for the download of Supplier Invoices"
+msgstr "Configuración para a descarga de facturas de Provedores"
+
+#. module: account_invoice_download
+#: model:ir.model,name:account_invoice_download.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__create_uid
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__create_uid
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__create_date
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__create_date
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_form
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_tree
+msgid "Date"
+msgstr "Data"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,help:account_invoice_download.field_account_invoice_download_config__last_run
+msgid "Date of the last successfull download"
+msgstr "Data da última descarga con éxito"
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_config__interval_type__days
+msgid "Day(s)"
+msgstr "Día(s)"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__display_name
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__display_name
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__display_name
+msgid "Display Name"
+msgstr "Mostrar Nome"
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
+#, python-format
+msgid "Download Bill '%s'"
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.actions.act_window,name:account_invoice_download.account_invoice_download_config_action
+#: model:ir.ui.menu,name:account_invoice_download.account_invoice_download_config_menu
+msgid "Download Bills"
+msgstr "Descargar Facturas"
+
+#. module: account_invoice_download
+#: model:ir.actions.act_window,name:account_invoice_download.account_invoice_download_credentials_action
+msgid "Download Bills Authentication"
+msgstr "Descargar Autenticación de facturas"
+
+#. module: account_invoice_download
+#: model:ir.actions.act_window,name:account_invoice_download.account_invoice_download_log_action
+#: model:ir.ui.menu,name:account_invoice_download.account_invoice_download_log_menu
+msgid "Download Bills Logs"
+msgstr "Descargar Rexistros de facturas"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__download_config_id
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+msgid "Download Config"
+msgstr "Descargar Config"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_res_partner__download_config_count
+#: model:ir.model.fields,field_description:account_invoice_download.field_res_users__download_config_count
+msgid "Download Config Count"
+msgstr "Descargar Cálculo Config"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.view_partner_property_form
+msgid "Download Config(s)"
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_res_partner__download_config_ids
+#: model:ir.model.fields,field_description:account_invoice_download.field_res_users__download_config_ids
+msgid "Download Configurations"
+msgstr "Descargar Configuracións"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+msgid "Download Every"
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__interval_type
+msgid "Download Frequency"
+msgstr "Descargar Frecuencia"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__method
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+msgid "Download Method"
+msgstr "Descargar Método"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+msgid "Download Parameters"
+msgstr "Descargar Parámetros"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__download_start_date
+msgid "Download Start Date"
+msgstr "Descargar Data de Inicio"
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
+#, python-format
+msgid ""
+"Failed to create invoice. Error: %(error)s. (parsed_inv=%(parsed_inv)s "
+"import_config=%(import_config)s)"
+msgstr ""
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
+#, python-format
+msgid "Failed to download invoice. Error: %s."
+msgstr "Non se puido descargar a factura. Erro: %s."
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_log__result__failure
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_form
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+msgid "Failure"
+msgstr "Fallo"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__interval_number
+msgid "Frequency"
+msgstr "Frecuencia"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_search
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+msgid "Group By"
+msgstr "Agrupar Por"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__id
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__id
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,help:account_invoice_download.field_account_invoice_download_config__password
+msgid ""
+"If you don't want to store the password in Odoo's database, leave this field "
+"empty and you will get a wizard to ask you the password on every download."
+msgstr ""
+"Se non desexa almacenar o contrasinal na base de datos de Odoo, deixe este "
+"campo baleiro e obterá un asistente que lle pedirá o contrasinal en cada "
+"descarga."
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__download_config_id
+msgid "Invoice Download Config"
+msgstr "Config de Descarga de Facturas"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_credentials_form
+msgid "Invoice Download Credentials"
+msgstr "Credenciais de Descarga de Facturas"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__invoice_ids_str
+msgid "Invoice Ids Str"
+msgstr "Ids de Factura Str"
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
+#, python-format
+msgid ""
+"Invoice number '%(invoice_number)s' dated %(date)s created (ID "
+"%(invoice_id)d)."
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__last_run
+msgid "Last Download Date"
+msgstr "Última Data de Descarga"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config____last_update
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials____last_update
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log____last_update
+msgid "Last Modified on"
+msgstr "Última Modificación o"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__write_uid
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__write_uid
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__write_uid
+msgid "Last Updated by"
+msgstr "Última Actualización por"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__write_date
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__write_date
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__write_date
+msgid "Last Updated on"
+msgstr "Última Actualización o"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__log_id
+msgid "Log"
+msgstr "Rexistro"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__login
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__login
+msgid "Login"
+msgstr "Inicio de sesión"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__log_ids
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+msgid "Logs"
+msgstr "Rexistros"
+
+#. module: account_invoice_download
+#: model:ir.model,name:account_invoice_download.model_account_invoice_download_log
+msgid "Logs for the download of Supplier Invoices"
+msgstr "Rexistros para a descarga de Facturas de Provedores"
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_config__method__manual
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_search
+msgid "Manual"
+msgstr "Manual"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__message
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_form
+msgid "Message"
+msgstr "Mensaxe"
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/wizard/account_invoice_download_credentials.py:0
+#, python-format
+msgid "Missing Invoice Download Config."
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_config__interval_type__months
+msgid "Month(s)"
+msgstr "Mes(é)"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__next_run
+msgid "Next Download Date"
+msgstr "Data da Próxima Descarga"
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
+#, python-format
+msgid "No backend configured for download configuration '%s'."
+msgstr "Non hai servidor configurado para a configuración de descarga '%s'."
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
+#, python-format
+msgid "No invoice downloaded."
+msgstr "Non se descargou ningunha factura."
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__invoice_count
+msgid "Number of Invoices Downloaded"
+msgstr "Número de Facturas Descargadas"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__partner_id
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__partner_id
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+msgid "Partner"
+msgstr "Socio"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+msgid "Partner or Download Config"
+msgstr "Socio ou Descargar Config"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__password
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_credentials__password
+msgid "Password"
+msgstr "Contrasinal"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_log__result
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+msgid "Result"
+msgstr "Resultado"
+
+#. module: account_invoice_download
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_tree
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_credentials_form
+msgid "Run Now"
+msgstr "Executar Agora"
+
+#. module: account_invoice_download
+#. odoo-python
+#: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
+#, python-format
+msgid ""
+"Skipping invoice %(invoice)s dated %(date)s because it already exists in "
+"Odoo (ID %(invoice_id)s)."
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_log__result__success
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_form
+#: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_log_search
+msgid "Success"
+msgstr "Éxito"
+
+#. module: account_invoice_download
+#: model:ir.model.constraint,message:account_invoice_download.constraint_account_invoice_download_config_backward_days_positive
+msgid "The backward days must be positive"
+msgstr "Os días atrasados deben ser positivos"
+
+#. module: account_invoice_download
+#: model:ir.model.constraint,message:account_invoice_download.constraint_account_invoice_download_config_interval_number_positive
+msgid "The frequency must be strictly positive"
+msgstr "A frecuencia debe ser estritamente positiva"
+
+#. module: account_invoice_download
+#: model:ir.model.fields,help:account_invoice_download.field_account_invoice_download_credentials__invoice_ids_str
+msgid ""
+"This field is a technical hack to be able to return the action with the "
+"created invoices"
+msgstr ""
+"Este campo é un hack técnico para poder devolver a acción coas facturas "
+"creadas"
+
+#. module: account_invoice_download
+#: model:ir.ui.menu,name:account_invoice_download.account_invoice_download_root_menu
+msgid "Vendor Bill Download"
+msgstr ""
+
+#. module: account_invoice_download
+#: model:ir.actions.server,name:account_invoice_download.account_invoice_download_cron_ir_actions_server
+#: model:ir.cron,cron_name:account_invoice_download.account_invoice_download_cron
+msgid "Vendor Bills Auto-Download"
+msgstr "Descarga Automática de Facturas de Provedores"
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_config__interval_type__weeks
+msgid "Week(s)"
+msgstr "Semana(s)"
+
+#. module: account_invoice_download
+#: model:ir.model,name:account_invoice_download.model_account_invoice_download_credentials
+msgid "Wizard to ask credentials to download invoice"
+msgstr "Asistente para solicitar credenciais para descargar a factura"
+
+#. module: account_invoice_download
+#: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_config__interval_type__years
+msgid "Year(s)"
+msgstr "Ano(s)"

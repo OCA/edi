@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2025-12-09 12:43+0000\n"
+"PO-Revision-Date: 2026-11-27 13:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,14 +14,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid "%d vendor bill(s) created"
-msgstr "%d fatture fornitore create"
+msgid "%(attrib_name)s: %(attrib_value)s"
+msgstr "%(attrib_name)s: %(attrib_value)s"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "%s vendor bill(s) created"
+msgstr "%s fattura/e fornitore create"
+
+#. module: account_invoice_import
+#: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
+msgid "<strong>CII</strong> (Cross Industry Invoice) XML,"
+msgstr "XML <strong>CII</strong> (Cross Industry Invoice),"
+
+#. module: account_invoice_import
+#: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
+msgid "<strong>Factur-X</strong> (PDF invoice with embedded CII XML file),"
+msgstr "<strong>Factur-X</strong> (fattura PDF con file XML CII incorporato),"
 
 #. module: account_invoice_import
 #. odoo-python
@@ -48,6 +65,11 @@ msgstr ""
 "oppure dalla mancata configurazione delle imposte sui prodotti o dalla "
 "mancata configurazione delle <em>Imposte predefinite</em> sul partner (se "
 "non ci sono prodotti nelle righe della fattura)."
+
+#. module: account_invoice_import
+#: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
+msgid "<strong>UBL</strong> (Universal Business Language) XML,"
+msgstr "XML <strong>UBL</strong> (Universal Business Language),"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__message_needaction
@@ -81,6 +103,13 @@ msgid "Adjustment on %s"
 msgstr "Adeguamento su %s"
 
 #. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Amount:"
+msgstr "Importo:"
+
+#. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__message_attachment_count
 msgid "Attachment Count"
 msgstr "Conteggio allegati"
@@ -92,10 +121,71 @@ msgid "Auto-create Bank Account of Supplier"
 msgstr "Crea automaticamente conto bancario del fornitore"
 
 #. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid ""
+"Bank account '%(acc_number)s' hasn't been created automatically because the "
+"vendor's country (%(vendor_country_code)s) is different from the country of "
+"the IBAN."
+msgstr ""
+"Il conto bancario '%(acc_number)s' non è stato creato automaticamente perché "
+"il Paese del fornitore (%(vendor_country_code)s) è diverso dal Paese "
+"dell'IBAN."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid ""
+"Bank account '%(acc_number)s' hasn't been created automatically because the "
+"vendor's country is in the SEPA zone and the bank account number is "
+"<strong>not a valid IBAN</strong>."
+msgstr ""
+"Il conto bancario '%(acc_number)s' non è stato creato automaticamente perché "
+"il Paese del fornitore appartiene all'area SEPA e il numero del conto "
+"bancario <strong>non è un IBAN valido</strong>."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Barcode: %s"
+msgstr "Codice a barre: %s"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Base:"
+msgstr "Imponibile:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Base: %s"
+msgstr "Imponibile: %s"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Buyer's Product Code: %s"
+msgstr "Codice prodotto acquisitore: %s"
+
+#. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_partner_create_form
 msgid "Cancel"
 msgstr "Annulla"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Coded reason: %s"
+msgstr "Motivo codificato: %s"
 
 #. module: account_invoice_import
 #: model:ir.model,name:account_invoice_import.model_res_company
@@ -153,6 +243,24 @@ msgid "Created on"
 msgstr "Creato il"
 
 #. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Currency %s is inactive in Odoo: you should activate it."
+msgstr "La valuta %s non è attiva in Odoo: è necessario attivarla."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid ""
+"Currency ISO code '%(invoice_currency_code)s' not found in Odoo: using "
+"company currency '%(company_currency_code)s'."
+msgstr ""
+"Il codice ISO della valuta '%(invoice_currency_code)s' non è stato trovato "
+"in Odoo: verrà utilizzata la valuta aziendale '%(company_currency_code)s'."
+
+#. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_res_partner__invoice_import_account_id
 #: model:ir.model.fields,field_description:account_invoice_import.field_res_users__invoice_import_account_id
 msgid "Default Expense Account"
@@ -171,10 +279,67 @@ msgid "Default Taxes"
 msgstr "Imposte predefinite"
 
 #. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Detailed import logs below:"
+msgstr "Di seguito i dettagli del registro di importazione:"
+
+#. module: account_invoice_import
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__debug_disable_company_check
+msgid "Disable Company Check"
+msgstr "Disabilita controllo azienda"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Discount:"
+msgstr "Sconto:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Discounts:"
+msgstr "Sconti:"
+
+#. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__display_name
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import_partner_create__display_name
 msgid "Display Name"
 msgstr "Nome visualizzato"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Electronic invoice import warnings:"
+msgstr "Avvisi sull’importazione della fattura elettronica:"
+
+#. module: account_invoice_import
+#: model_terms:ir.ui.view,arch_db:account_invoice_import.view_move_form
+msgid "Ext. ID"
+msgstr "ID est."
+
+#. module: account_invoice_import
+#: model_terms:ir.ui.view,arch_db:account_invoice_import.view_move_form
+msgid "External ID"
+msgstr "ID esterno"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Extra Charge:"
+msgstr "Spese aggiuntive:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Extra Discount:"
+msgstr "Sconto aggiuntivo:"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__message_follower_ids
@@ -199,12 +364,6 @@ msgstr "Forza descrizione riga fattura"
 #: model:ir.model.fields,field_description:account_invoice_import.field_res_users__invoice_import_journal_id
 msgid "Force Purchase Journal"
 msgstr "Forza registro acquisti"
-
-#. module: account_invoice_import
-#: model:ir.model.fields,field_description:account_invoice_import.field_res_partner__invoice_import_single_line
-#: model:ir.model.fields,field_description:account_invoice_import.field_res_users__invoice_import_single_line
-msgid "Force Single Invoice Line"
-msgstr "Forza riga singola fattura"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__has_message
@@ -234,23 +393,34 @@ msgid "If empty, Odoo will use the first purchase journal."
 msgstr "Se vuota, Odoo userà il primo registro acquisti."
 
 #. module: account_invoice_import
+#: model:ir.model.fields,help:account_invoice_import.field_account_invoice_import__debug_disable_company_check
+msgid ""
+"If enabled, it will disable the check that the buyer company correspond to "
+"the company of the wizard. It is useful for debug purposes to test the "
+"import of a vendor bill in a test database."
+msgstr ""
+"Se attivata, disabilita il controllo che verifica che l’azienda acquirente "
+"corrisponda all’azienda della procedura guidata. È utile a scopo di debug "
+"per testare l’importazione di una fattura fornitore in un database di test."
+
+#. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
 msgid ""
 "If the format you need is not listed above, you should install an "
-"additionnal Odoo module that adds support for that format (e.g. "
-"<em>account_invoice_import_facturx</em>, <em>account_invoice_import_ubl</"
-"em>, <em>account_invoice_import_simple_pdf</em>, etc)."
+"additionnal Odoo module that adds support for that format."
 msgstr ""
-"Se il formato di cui si ha bisogno non è elencato sopra, si dovrebbe "
-"installare un modulo Odoo aggiuntivo che aggiunga il supporto per quel "
-"formato (ad esempio <em>account_invoice_import_facturx</em>, "
-"<em>account_invoice_import_ubl</em>, <em>account_invoice_import_simple_pdf</"
-"em>, ecc.)."
+"Se il formato necessario non è elencato sopra, è necessario installare un "
+"modulo Odoo aggiuntivo che supporti tale formato."
 
 #. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
 msgid "Import"
 msgstr "Importa"
+
+#. module: account_invoice_import
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_move_line__import_invoice_line_identifier
+msgid "Import Identifier"
+msgstr "Identificativo importazione"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_bank_statement_line__import_partner_data
@@ -261,11 +431,6 @@ msgid "Import Partner Data"
 msgstr "Imposta dati partner"
 
 #. module: account_invoice_import
-#: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
-msgid "Import Supplier Invoice or Refund"
-msgstr "Imposta fattura o rimborso fornitore"
-
-#. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #: model:ir.actions.act_window,name:account_invoice_import.account_invoice_import_action
@@ -273,6 +438,13 @@ msgstr "Imposta fattura o rimborso fornitore"
 #, python-format
 msgid "Import Vendor Bills"
 msgstr "Importa fatture fornitore"
+
+#. module: account_invoice_import
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_bank_statement_line__import_check_total
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_move__import_check_total
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_payment__import_check_total
+msgid "Import Verification Total"
+msgstr "Totale di verifica dell’importazione"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_bank_statement_line__import_warnings
@@ -289,11 +461,32 @@ msgid "Import of file %s"
 msgstr "Importazione del file %s"
 
 #. module: account_invoice_import
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_bank_statement_line__imported
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_move__imported
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_payment__imported
+msgid "Imported"
+msgstr "Importato"
+
+#. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
 msgid "Invoice '%(filename)s' already exists in Odoo: %(existing_inv)s."
 msgstr "La fattura %(filename)s esiste già in Odoo: %(existing_inv)s."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Invoice Line External ID:"
+msgstr "ID esterno riga fattura:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Invoice already exists in Odoo: %(existing_inv)s"
+msgstr "La fattura esiste già in Odoo: %(existing_inv)s"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__message_is_follower
@@ -309,6 +502,11 @@ msgstr "Registro"
 #: model:ir.model,name:account_invoice_import.model_account_move
 msgid "Journal Entry"
 msgstr "Registrazione contabile"
+
+#. module: account_invoice_import
+#: model:ir.model,name:account_invoice_import.model_account_move_line
+msgid "Journal Item"
+msgstr "Movimento contabile"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import____last_update
@@ -340,6 +538,45 @@ msgid "Main Attachment"
 msgstr "Allegato principale"
 
 #. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid ""
+"Matched unit of measure (UoM) is <strong>%(matched_uom)s</strong>, but this "
+"UoM doesn't belong to the same category as UoM <strong>%(product_uom)s</"
+"strong> configured on product <em>%(product)s</em>. So Odoo has set the UoM "
+"of the product (%(product_uom)s)."
+msgstr ""
+"L’unità di misura (UdM) corrispondente è <strong>%(matched_uom)s</strong>, "
+"ma questa UdM non appartiene alla stessa categoria dell’UdM "
+"<strong>%(product_uom)s</strong> configurata sul prodotto <em>%(product)s</"
+"em>. Odoo ha quindi impostato l’UdM del prodotto (%(product_uom)s)."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid ""
+"Matched with bank account <strong>%(bank_account)s</strong>, but this bank "
+"account is <strong>archived</strong>. You should re-activate it."
+msgstr ""
+"Corrispondenza trovata con il conto bancario <strong>%(bank_account)s</"
+"strong>, ma questo conto bancario è <strong>archiviato</strong>. È "
+"necessario riattivarlo."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid ""
+"Matched with bank account <strong>%(bank_account)s</strong>, but this bank "
+"account is not allowed yet for outgoing payments."
+msgstr ""
+"Corrispondenza trovata con il conto bancario <strong>%(bank_account)s</"
+"strong>, ma questo conto bancario non è ancora abilitato per i pagamenti in "
+"uscita."
+
+#. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__message_has_error
 msgid "Message Delivery error"
 msgstr "Errore di consegna messaggio"
@@ -353,6 +590,26 @@ msgstr "Messaggi"
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
+msgid "Missing company in the import configuration."
+msgstr "Azienda mancante nella configurazione dell’importazione."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid ""
+"New bank account <strong>%(bank_account)s</strong> created. You must check "
+"that this bank account really belongs to the vendor and then allow it for "
+"outgoing payments."
+msgstr ""
+"È stato creato il nuovo conto bancario <strong>%(bank_account)s</strong>. È "
+"necessario verificare che questo conto bancario appartenga effettivamente al "
+"fornitore e quindi abilitarlo per i pagamenti in uscita."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
 msgid "No invoice created."
 msgstr "Nessuna fattura creata."
 
@@ -360,8 +617,29 @@ msgstr "Nessuna fattura creata."
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid "No journal with type %(journal_type)s in company %(company)s."
-msgstr "Nessun registro con tipo %(journal_type)s nell'azienda %(company)s."
+msgid "Non-VAT Tax with code '%s' (not in UNTDID 5153)"
+msgstr "Imposta non IVA con codice '%s' (non presente in UNTDID 5153)"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Note (%(note_categ)s): %(note_content)s"
+msgstr "Nota (%(note_categ)s): %(note_content)s"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Note:"
+msgstr "Nota:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Notes extracted from the electronic invoice:"
+msgstr "Note estratte dalla fattura elettronica:"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__message_needaction_counter
@@ -387,8 +665,24 @@ msgstr "Numero di messaggi con errore di consegna"
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid "Only the date format 102 is supported."
-msgstr "È supportato solo il formato 102."
+msgid ""
+"Odoo failed to read the XML invoice '%(filename)s'. Did you install the Odoo "
+"module to support this type of file?"
+msgstr ""
+"Odoo non è riuscito a leggere la fattura XML '%(filename)s'. È stato "
+"installato il modulo Odoo necessario per supportare questo tipo di file?"
+
+#. module: account_invoice_import
+#: model:ir.model.fields.selection,name:account_invoice_import.selection__res_partner__invoice_import_shrink_lines__per_vat_rate
+msgid "One Line per VAT rate"
+msgstr "Una riga per aliquota IVA"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Origin:"
+msgstr "Origine:"
 
 #. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__invoice_attachment_ids
@@ -466,6 +760,34 @@ msgstr ""
 "em> dell'importazione della fattura fornitore."
 
 #. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Price unit w/o extra charges:"
+msgstr "Prezzo unitario senza spese aggiuntive:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Product Code: %s"
+msgstr "Codice prodotto: %s"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Rate:"
+msgstr "Aliquota:"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Rate: %s %%"
+msgstr "Aliquota: %s %%"
+
+#. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_res_partner__invoice_import_move_id
 #: model:ir.model.fields,field_description:account_invoice_import.field_res_users__invoice_import_move_id
 msgid "Related Imported Vendor Bill"
@@ -477,11 +799,27 @@ msgid "Set partner"
 msgstr "Imposta partner"
 
 #. module: account_invoice_import
+#: model:ir.model.fields,field_description:account_invoice_import.field_account_invoice_import__show_debug_disable_company_check
+msgid "Show Debug Disable Company Check"
+msgstr "Mostra disabilitazione controllo azienda per debug"
+
+#. module: account_invoice_import
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_bank_statement_line__show_import_warnings
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_move__show_import_warnings
 #: model:ir.model.fields,field_description:account_invoice_import.field_account_payment__show_import_warnings
 msgid "Show Import Warnings"
 msgstr "Visualizza avvisi importazione"
+
+#. module: account_invoice_import
+#: model:ir.model.fields,field_description:account_invoice_import.field_res_partner__invoice_import_shrink_lines
+#: model:ir.model.fields,field_description:account_invoice_import.field_res_users__invoice_import_shrink_lines
+msgid "Shrink Invoice Lines"
+msgstr "Raggruppa righe fattura"
+
+#. module: account_invoice_import
+#: model:ir.model.fields.selection,name:account_invoice_import.selection__res_partner__invoice_import_shrink_lines__single
+msgid "Single Line"
+msgstr "Riga singola"
 
 #. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
@@ -510,6 +848,14 @@ msgstr ""
 "%(initial_amount)s)."
 
 #. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "The XML file '%(filename)s' is not XML-compliant. Error: %(err)s"
+msgstr ""
+"Il file XML '%(filename)s' non è conforme allo standard XML. Errore: %(err)s"
+
+#. module: account_invoice_import
 #: model:ir.model.fields,help:account_invoice_import.field_res_partner__invoice_import_account_id
 #: model:ir.model.fields,help:account_invoice_import.field_res_users__invoice_import_account_id
 msgid ""
@@ -521,17 +867,62 @@ msgstr ""
 
 #. module: account_invoice_import
 #. odoo-python
-#: code:addons/account_invoice_import/models/res_partner.py:0
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid "The vendor bill %(move)s already has a partner %(partner)s."
-msgstr "La fattura del fornitore %(move)s ha già un partner %(partner)s."
+msgid ""
+"The electronic invoice states the bank account number "
+"<strong>%(bank_account_number)s</strong>, but this bank account doesn't "
+"exist in Odoo for partner <em>%(commercial_partner)s</em> and the option to "
+"auto-create bank accounts upon invoice import is not enabled."
+msgstr ""
+"La fattura elettronica indica il numero di conto bancario "
+"<strong>%(bank_account_number)s</strong>, ma questo conto bancario non "
+"esiste in Odoo per il partner <em>%(commercial_partner)s</em> e l’opzione "
+"per creare automaticamente i conti bancari durante l’importazione delle "
+"fatture non è attivata."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/models/account_move.py:0
+#, python-format
+msgid ""
+"The invoice on which you are trying to update the partner already exists: %s."
+msgstr ""
+"La fattura per la quale si sta tentando di aggiornare il partner esiste già: "
+"%s."
 
 #. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid "This XML file is not XML-compliant. Error: %s"
-msgstr "Questo file XML non è conforme allo standard XML. Errore: %s"
+msgid ""
+"The invoice to import already exists (%(existing_inv)s) but it's total "
+"amount (%(existing_inv_total_amount)s) doesn't match the total amount of the "
+"invoice to import (%(import_inv_total_amount)s)."
+msgstr ""
+"La fattura da importare esiste già (%(existing_inv)s), ma il suo importo "
+"totale (%(existing_inv_total_amount)s) non corrisponde all’importo totale "
+"della fattura da importare (%(import_inv_total_amount)s)."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/models/account_move.py:0
+#, python-format
+msgid ""
+"The total amount of the vendor bill/refund in Odoo (%(amount_total)s) is "
+"different from the total amount read on the imported invoice "
+"(%(import_check_total)s)."
+msgstr ""
+"L’importo totale della fattura/nota di credito fornitore in Odoo "
+"(%(amount_total)s) è diverso dall’importo totale rilevato nella fattura "
+"importata (%(import_check_total)s)."
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/models/res_partner.py:0
+#, python-format
+msgid "The vendor bill %(move)s already has a partner %(partner)s."
+msgstr "La fattura del fornitore %(move)s ha già un partner %(partner)s."
 
 #. module: account_invoice_import
 #: model:ir.model.fields,help:account_invoice_import.field_res_company__invoice_import_email
@@ -547,12 +938,10 @@ msgstr ""
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid ""
-"This invoice has been created automatically via file import. Origin: "
-"<strong>%s</strong>."
+msgid "This invoice has been created automatically via file import."
 msgstr ""
-"Questa fattura è stata creata automaticamente tramite importazione file. "
-"Origine: <strong>%s</strong>."
+"Questa fattura è stata creata automaticamente tramite importazione di un "
+"file."
 
 #. module: account_invoice_import
 #: model:ir.model.constraint,message:account_invoice_import.constraint_res_company_invoice_import_email_uniq
@@ -574,11 +963,21 @@ msgstr "Questo partner non esiste in Odoo"
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
 msgid ""
-"This type of XML invoice is not supported. Did you install the module to "
-"support this type of file?"
+"Trying to import invoice in company %(company)s that has VAT number "
+"'%(import_company_vat)s' but the invoice to import contains VAT number "
+"'%(invoice_vat)s'"
 msgstr ""
-"Questo tipo di fattura XML non è supportato. Hai installato il modulo per "
-"supportare questo tipo di file?"
+"Si sta tentando di importare una fattura nell’azienda %(company)s, che ha "
+"partita IVA '%(import_company_vat)s', ma la fattura da importare contiene la "
+"partita IVA '%(invoice_vat)s'"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "Unknown reason code '%(code)s' (not in UNTDID %(untdid)s)"
+msgstr ""
+"Codice motivo sconosciuto '%(code)s' (non presente in UNTDID %(untdid)s)"
 
 #. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_partner_create_form
@@ -589,10 +988,10 @@ msgstr "Aggiorna partner"
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
 msgid ""
 "Upload below the vendor bills/refunds as PDF or XML file: Odoo will create a "
-"draft vendor bills refund for each file."
+"draft vendor bill/refund for each file."
 msgstr ""
-"Carica qui sotto le fatture/i rimborsi del fornitore come file PDF o XML: "
-"Odoo creerà una bozza di rimborso delle fatture del fornitore per ciascun "
+"Caricare di seguito le fatture/note di credito dei fornitori come file PDF o "
+"XML: Odoo creerà una fattura/nota di credito fornitore in bozza per ogni "
 "file."
 
 #. module: account_invoice_import
@@ -617,6 +1016,13 @@ msgid "Website communication history"
 msgstr "Cronologia comunicazioni sito web"
 
 #. module: account_invoice_import
+#: model:ir.model.fields,help:account_invoice_import.field_account_move_line__import_invoice_line_identifier
+msgid "When importing a vendor bill, this field stores BT-126"
+msgstr ""
+"Durante l’importazione di una fattura fornitore, questo campo memorizza "
+"BT-126"
+
+#. module: account_invoice_import
 #: model:ir.model,name:account_invoice_import.model_account_invoice_import_partner_create
 msgid "Wizard to create a new partner or update an existing partner"
 msgstr ""
@@ -632,23 +1038,18 @@ msgstr "Procedura guidata per importare fatture rimborsi"
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid ""
-"You are importing a customer invoice/refund in journal '%s' which is not a "
-"sale journal."
+msgid "Wrong value for 'if_already_exists' key in import_config (%s)."
 msgstr ""
-"Stai importando una fattura/rimborso cliente nel registro '%s' che non è un "
-"registro di vendita."
+"Valore non valido per la chiave 'if_already_exists' in import_config (%s)."
 
 #. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid ""
-"You are importing a vendor bill/refund in journal '%s' which is not a "
-"purchase journal."
+msgid "Wrong value for 'invoice_type' key in import configuration (%s)"
 msgstr ""
-"Stai importando una fattura/rimborso fornitore nel registro '%s' che non è "
-"un registro acquisti."
+"Valore non valido per la chiave 'invoice_type' nella configurazione di "
+"importazione (%s)"
 
 #. module: account_invoice_import
 #. odoo-python
@@ -704,26 +1105,113 @@ msgstr "È necessario selezionare le fatture del fornitore da importare."
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
 msgid ""
-"email sent by <b>{email_from}</b> on {date} with subject <b>{subject}</b>"
+"email sent by <strong>%(email_from)s</strong> on %(date)s with subject "
+"<strong>%(subject)s</strong>"
 msgstr ""
-"E-mail inviata da <b>{email_from}</b> il {date} con oggetto <b>{subject}</b>"
+"email inviata da <strong>%(email_from)s</strong> il %(date)s con oggetto "
+"<strong>%(subject)s</strong>"
+
+#. module: account_invoice_import
+#. odoo-python
+#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
+#, python-format
+msgid "no reason specified"
+msgstr "nessun motivo specificato"
 
 #. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.view_partner_property_form
 msgid "on imported vendor bill"
 msgstr "sulla fattura fornitore importata"
 
-#. module: account_invoice_import
-#. odoo-python
-#: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 #, python-format
-msgid "unspecified"
-msgstr "non indicato"
+#~ msgid "%d vendor bill(s) created"
+#~ msgstr "%d fatture fornitore create"
+
+#~ msgid "Force Single Invoice Line"
+#~ msgstr "Forza riga singola fattura"
+
+#~ msgid ""
+#~ "If the format you need is not listed above, you should install an "
+#~ "additionnal Odoo module that adds support for that format (e.g. "
+#~ "<em>account_invoice_import_facturx</em>, <em>account_invoice_import_ubl</"
+#~ "em>, <em>account_invoice_import_simple_pdf</em>, etc)."
+#~ msgstr ""
+#~ "Se il formato di cui si ha bisogno non è elencato sopra, si dovrebbe "
+#~ "installare un modulo Odoo aggiuntivo che aggiunga il supporto per quel "
+#~ "formato (ad esempio <em>account_invoice_import_facturx</em>, "
+#~ "<em>account_invoice_import_ubl</em>, "
+#~ "<em>account_invoice_import_simple_pdf</em>, ecc.)."
+
+#~ msgid "Import Supplier Invoice or Refund"
+#~ msgstr "Imposta fattura o rimborso fornitore"
+
+#, python-format
+#~ msgid "No journal with type %(journal_type)s in company %(company)s."
+#~ msgstr "Nessun registro con tipo %(journal_type)s nell'azienda %(company)s."
+
+#, python-format
+#~ msgid "Only the date format 102 is supported."
+#~ msgstr "È supportato solo il formato 102."
+
+#, python-format
+#~ msgid "This XML file is not XML-compliant. Error: %s"
+#~ msgstr "Questo file XML non è conforme allo standard XML. Errore: %s"
 
 #, python-format
 #~ msgid ""
-#~ "Partner created from imported vendor bill <a href=# data-oe-model=pos."
-#~ "order data-oe-id=%(move_id)d>%(move_name)s</a>"
+#~ "This invoice has been created automatically via file import. Origin: "
+#~ "<strong>%s</strong>."
+#~ msgstr ""
+#~ "Questa fattura è stata creata automaticamente tramite importazione file. "
+#~ "Origine: <strong>%s</strong>."
+
+#, python-format
+#~ msgid ""
+#~ "This type of XML invoice is not supported. Did you install the module to "
+#~ "support this type of file?"
+#~ msgstr ""
+#~ "Questo tipo di fattura XML non è supportato. Hai installato il modulo per "
+#~ "supportare questo tipo di file?"
+
+#~ msgid ""
+#~ "Upload below the vendor bills/refunds as PDF or XML file: Odoo will "
+#~ "create a draft vendor bills refund for each file."
+#~ msgstr ""
+#~ "Carica qui sotto le fatture/i rimborsi del fornitore come file PDF o XML: "
+#~ "Odoo creerà una bozza di rimborso delle fatture del fornitore per ciascun "
+#~ "file."
+
+#, python-format
+#~ msgid ""
+#~ "You are importing a customer invoice/refund in journal '%s' which is not "
+#~ "a sale journal."
+#~ msgstr ""
+#~ "Stai importando una fattura/rimborso cliente nel registro '%s' che non è "
+#~ "un registro di vendita."
+
+#, python-format
+#~ msgid ""
+#~ "You are importing a vendor bill/refund in journal '%s' which is not a "
+#~ "purchase journal."
+#~ msgstr ""
+#~ "Stai importando una fattura/rimborso fornitore nel registro '%s' che non "
+#~ "è un registro acquisti."
+
+#, python-format
+#~ msgid ""
+#~ "email sent by <b>{email_from}</b> on {date} with subject <b>{subject}</b>"
+#~ msgstr ""
+#~ "E-mail inviata da <b>{email_from}</b> il {date} con oggetto <b>{subject}</"
+#~ "b>"
+
+#, python-format
+#~ msgid "unspecified"
+#~ msgstr "non indicato"
+
+#, python-format
+#~ msgid ""
+#~ "Partner created from imported vendor bill <a href=# data-oe-"
+#~ "model=pos.order data-oe-id=%(move_id)d>%(move_name)s</a>"
 #~ msgstr ""
 #~ "Partner creato dalla fattura del fornitore importata <a href=# data-oe-"
 #~ "model=pos.order data-oe-id=%(move_id)d>%(move_name)s</a>"

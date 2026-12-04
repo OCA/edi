@@ -4,7 +4,7 @@
 
 {
     "name": "Account Invoice Import Factur-X",
-    "version": "16.0.1.0.0",
+    "version": "16.0.1.1.0",
     "category": "Invoicing Management",
     "license": "AGPL-3",
     "summary": "Import Factur-X/ZUGFeRD Vendor Bills",
@@ -15,5 +15,5 @@
     "external_dependencies": {"python": ["factur-x"]},
     "data": ["wizard/account_invoice_import_view.xml"],
     "demo": ["demo/demo_data.xml"],
-    "installable": True,
+    "installable": False,
 }
