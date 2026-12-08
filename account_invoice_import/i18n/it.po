@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-23 10:46+0000\n"
+"PO-Revision-Date: 2026-12-08 11:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -20,7 +20,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "%(attrib_name)s: %(attrib_value)s"
-msgstr ""
+msgstr "%(attrib_name)s: %(attrib_value)s"
 
 #. module: account_invoice_import
 #. odoo-python
@@ -142,7 +142,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Barcode: %s"
-msgstr ""
+msgstr "Codice a barre: %s"
 
 #. module: account_invoice_import
 #. odoo-python
@@ -160,7 +160,7 @@ msgstr "Imponibile: %s"
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Buyer's Product Code: %s"
-msgstr ""
+msgstr "Codice prodotto acquisitore: %s"
 
 #. module: account_invoice_import
 #: model_terms:ir.ui.view,arch_db:account_invoice_import.account_invoice_import_form
@@ -595,13 +595,13 @@ msgstr "Imposta non IVA con codice '%s' (non in UNTDID 5153)"
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Note (%(note_categ)s): %(note_content)s"
-msgstr ""
+msgstr "Nota (%(note_categ)s): %(note_content)s"
 
 #. module: account_invoice_import
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Note:"
-msgstr ""
+msgstr "Nota:"
 
 #. module: account_invoice_import
 #. odoo-python
@@ -730,7 +730,7 @@ msgstr "Prezzo unitario senza costo extra:"
 #. odoo-python
 #: code:addons/account_invoice_import/wizard/account_invoice_import.py:0
 msgid "Product Code: %s"
-msgstr ""
+msgstr "Codice prodotto: %s"
 
 #. module: account_invoice_import
 #. odoo-python
