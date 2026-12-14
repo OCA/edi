@@ -6,31 +6,37 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 19:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "%(count)s invoice lines have price mismatches with their related purchase "
 "order lines."
 msgstr ""
+"%(count)s liñas de factura teñen discrepancias de prezo coas súas liñas de "
+"pedido de compra relacionadas."
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "%(count)s invoice lines have quantity mismatches with their related purchase"
 " order lines."
 msgstr ""
+"%(count)s liñas de factura teñen discrepancias de cantidade coas súas liñas "
+"de pedido de compra relacionadas."
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
@@ -43,482 +49,582 @@ msgstr ""
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_form_view
+#, fuzzy
 msgid "Alert"
-msgstr ""
+msgstr "Alerta"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__po_line_qty_invoiced
+#, fuzzy
 msgid "Billed Qty"
-msgstr ""
+msgstr "Cant. facturada"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_line_select_purchase_line_wizard_form_view
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_mismatch
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_mismatch
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_mismatch
+#, fuzzy
 msgid ""
 "Checked when this invoice has at least one line that does not fully match "
 "its related purchase order line."
 msgstr ""
+"Marcado cando esta factura ten polo menos unha liña que non coincide "
+"completamente coa súa liña de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_other_mismatch
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_other_mismatch
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_other_mismatch
+#, fuzzy
 msgid ""
 "Checked when this invoice has at least one line with a non-quantity mismatch"
 " against its related purchase order line."
 msgstr ""
+"Marcado cando esta factura ten polo menos unha liña cunha discrepancia que "
+"non é de cantidade respecto da súa liña de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_quantity_mismatch
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_quantity_mismatch
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_quantity_mismatch
+#, fuzzy
 msgid ""
 "Checked when this invoice has at least one line with a quantity mismatch "
 "against its related purchase order line."
 msgstr ""
+"Marcado cando esta factura ten polo menos unha liña cunha discrepancia de "
+"cantidade respecto da súa liña de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_mismatch
+#, fuzzy
 msgid ""
 "Checked when this invoice line does not fully match its related purchase "
 "order line."
 msgstr ""
+"Marcado cando esta liña de factura non coincide completamente coa súa liña "
+"de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_other_mismatch
+#, fuzzy
 msgid ""
 "Checked when this invoice line has a non-quantity mismatch with its related "
 "purchase order line."
 msgstr ""
+"Marcado cando esta liña de factura ten unha discrepancia que non é de "
+"cantidade coa súa liña de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_quantity_mismatch
+#, fuzzy
 msgid ""
 "Checked when this invoice line has a quantity mismatch with its related "
 "purchase order line."
 msgstr ""
+"Marcado cando esta liña de factura ten unha discrepancia de cantidade coa "
+"súa liña de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.purchase_order_line_form_view
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_mismatch_details
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_mismatch_details
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_mismatch_details
+#, fuzzy
 msgid ""
 "Human-readable description of the differences between invoice lines and "
 "their related purchase order lines."
 msgstr ""
+"Descrición lexible das diferenzas entre as liñas de factura e as súas liñas "
+"de pedido de compra relacionadas."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_other_mismatch_details
+#, fuzzy
 msgid ""
 "Human-readable description of the non-quantity differences between this "
 "invoice line and the related purchase order line."
 msgstr ""
+"Descrición lexible das diferenzas que non son de cantidade entre esta liña "
+"de factura e a liña de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_quantity_mismatch_details
+#, fuzzy
 msgid ""
 "Human-readable description of the quantity differences between this invoice "
 "line and the related purchase order line."
 msgstr ""
+"Descrición lexible das diferenzas de cantidade entre esta liña de factura e "
+"a liña de pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.purchase_order_line_form_view
+#, fuzzy
 msgid "Invoice"
-msgstr ""
+msgstr "Factura"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_line_select_purchase_line_wizard_form_view
+#, fuzzy
 msgid "Invoice line"
-msgstr ""
+msgstr "Liña de factura"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Invoice unit price is %(invoice_price)s; purchase order unit price is "
 "%(po_price)s."
 msgstr ""
+"O prezo unitario da factura é %(invoice_price)s; o prezo unitario do pedido "
+"de compra é %(po_price)s."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model,name:account_edi_ubl_cii_purchase_match.model_account_move
+#, fuzzy
 msgid "Journal Entry"
-msgstr ""
+msgstr "Asento contable"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model,name:account_edi_ubl_cii_purchase_match.model_account_move_line
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__description
+#, fuzzy
 msgid "Label"
-msgstr ""
+msgstr "Etiqueta"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__purchase_order_line_id
+#, fuzzy
 msgid "Line"
-msgstr ""
+msgstr "Liña"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__move_line_id
+#, fuzzy
 msgid "Move Line"
-msgstr ""
+msgstr "Liña de movemento"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__move_line_price_subtotal
+#, fuzzy
 msgid "Move line Subtotal"
-msgstr ""
+msgstr "Subtotal da liña do asento"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__move_line_price_unit
+#, fuzzy
 msgid "Move line Unit Price"
-msgstr ""
+msgstr "Prezo unitario da liña do asento"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move.py:0
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "No product"
-msgstr ""
+msgstr "Sen produto"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_other_mismatch_count
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_other_mismatch_count
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_other_mismatch_count
+#, fuzzy
 msgid "Number of invoice lines with non-quantity mismatches."
-msgstr ""
+msgstr "Número de liñas de factura con discrepancias que non son de cantidade."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_quantity_mismatch_count
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_quantity_mismatch_count
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_quantity_mismatch_count
+#, fuzzy
 msgid "Number of invoice lines with quantity mismatches."
-msgstr ""
+msgstr "Número de liñas de factura con discrepancias de cantidade."
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "One invoice line has a price mismatch with its related purchase order line."
 msgstr ""
+"Unha liña de factura ten unha discrepancia de prezo coa súa liña de pedido "
+"de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "One invoice line has a quantity mismatch with its related purchase order "
 "line."
 msgstr ""
+"Unha liña de factura ten unha discrepancia de cantidade coa súa liña de "
+"pedido de compra relacionada."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__po_line_product_uom_qty
+#, fuzzy
 msgid "Ordered Qty"
-msgstr ""
+msgstr "Cant. Pedida"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__po_line_price_subtotal
+#, fuzzy
 msgid "PO line Subtotal"
-msgstr ""
+msgstr "Subtotal da liña do pedido de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__po_line_price_unit
+#, fuzzy
 msgid "PO line Unit Price"
-msgstr ""
+msgstr "Prezo unitario da liña do pedido de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__partner_id
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_form_view
-#, python-format
+#, fuzzy, python-format
 msgid "Price mismatch"
-msgstr ""
+msgstr "Discrepancia de prezo"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__product_domain
+#, fuzzy
 msgid "Product Domain"
-msgstr ""
+msgstr "Dominio do produto"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_form_view
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_line_select_purchase_line_wizard_form_view
+#, fuzzy
 msgid "Purchase Line"
-msgstr ""
+msgstr "Liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_mismatch
+#, fuzzy
 msgid "Purchase Line Mismatch"
-msgstr ""
+msgstr "Discrepancia na liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_mismatch_summary
+#, fuzzy
 msgid "Purchase Line Mismatch Summary"
-msgstr ""
+msgstr "Resumo das discrepancias na liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_other_mismatch
+#, fuzzy
 msgid "Purchase Line Other Mismatch"
-msgstr ""
+msgstr "Outra discrepancia na liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_other_mismatch_details
+#, fuzzy
 msgid "Purchase Line Other Mismatch Details"
-msgstr ""
+msgstr "Detalles doutras discrepancias na liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_quantity_mismatch
+#, fuzzy
 msgid "Purchase Line Quantity Mismatch"
-msgstr ""
+msgstr "Discrepancia de cantidade na liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_quantity_mismatch_details
+#, fuzzy
 msgid "Purchase Line Quantity Mismatch Details"
-msgstr ""
+msgstr "Detalles da discrepancia de cantidade na liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_mismatch
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_mismatch
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_mismatch
+#, fuzzy
 msgid "Purchase Mismatch"
-msgstr ""
+msgstr "Discrepancia na compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_mismatch_details
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_mismatch_details
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_mismatch_details
+#, fuzzy
 msgid "Purchase Mismatch Details"
-msgstr ""
+msgstr "Detalles da discrepancia na compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__purchase_order_ids
+#, fuzzy
 msgid "Purchase Order"
-msgstr ""
+msgstr "Pedido de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_other_mismatch
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_other_mismatch
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_other_mismatch
+#, fuzzy
 msgid "Purchase Other Mismatch"
-msgstr ""
+msgstr "Outra discrepancia na compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_other_mismatch_count
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_other_mismatch_count
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_other_mismatch_count
+#, fuzzy
 msgid "Purchase Other Mismatch Count"
-msgstr ""
+msgstr "Número doutras discrepancias na compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_other_mismatch_summary
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_other_mismatch_summary
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_other_mismatch_summary
+#, fuzzy
 msgid "Purchase Other Mismatch Summary"
-msgstr ""
+msgstr "Resumo doutras discrepancias da compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_quantity_mismatch
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_quantity_mismatch
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_quantity_mismatch
+#, fuzzy
 msgid "Purchase Quantity Mismatch"
-msgstr ""
+msgstr "Discrepancia de cantidade na compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_quantity_mismatch_count
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_quantity_mismatch_count
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_quantity_mismatch_count
+#, fuzzy
 msgid "Purchase Quantity Mismatch Count"
-msgstr ""
+msgstr "Número de discrepancias de cantidade na compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_quantity_mismatch_summary
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move__purchase_quantity_mismatch_summary
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_quantity_mismatch_summary
+#, fuzzy
 msgid "Purchase Quantity Mismatch Summary"
-msgstr ""
+msgstr "Resumo de discrepancias de cantidade na compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_form_view
-#, python-format
+#, fuzzy, python-format
 msgid "Purchase mismatch details"
-msgstr ""
+msgstr "Detalles das discrepancias da compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__move_line_quantity
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Quantity and price mismatch"
-msgstr ""
+msgstr "Discrepancia de cantidade e prezo"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_form_view
-#, python-format
+#, fuzzy, python-format
 msgid "Quantity mismatch"
-msgstr ""
+msgstr "Discrepancia de cantidade"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__po_line_qty_received
+#, fuzzy
 msgid "Received Qty"
-msgstr ""
+msgstr "Cant. recibida"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_form_view
+#, fuzzy
 msgid "Select Purchase Line"
-msgstr ""
+msgstr "Seleccionar liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_line_select_purchase_line_wizard_form_view
+#, fuzzy
 msgid "Select The Purchase Line"
-msgstr ""
+msgstr "Seleccionar a liña de compra"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move_line__purchase_line_mismatch_summary
+#, fuzzy
 msgid "Short description of the purchase order matching issue."
-msgstr ""
+msgstr "Descrición breve do problema de coincidencia do pedido de compra."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_other_mismatch_summary
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_other_mismatch_summary
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_other_mismatch_summary
+#, fuzzy
 msgid "Short summary of non-quantity mismatches."
-msgstr ""
+msgstr "Resumo breve das discrepancias que non son de cantidade."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_bank_statement_line__purchase_quantity_mismatch_summary
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move__purchase_quantity_mismatch_summary
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_payment__purchase_quantity_mismatch_summary
+#, fuzzy
 msgid "Short summary of quantity mismatches."
-msgstr ""
+msgstr "Resumo breve das discrepancias de cantidade."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_line_select_purchase_line_wizard_form_view
+#, fuzzy
 msgid "Subtotal"
-msgstr ""
+msgstr "Subtotal"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,field_description:account_edi_ubl_cii_purchase_match.field_account_move_line__supplier_product_code
+#, fuzzy
 msgid "Supplier Product Code"
-msgstr ""
+msgstr "Código de produto do provedor"
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The following differences were detected between this invoice and its related"
 " purchase order lines:\n"
 msgstr ""
+"Detectáronse as seguintes diferenzas entre esta factura e as liñas do pedido "
+"de compra relacionadas:\n"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model.fields,help:account_edi_ubl_cii_purchase_match.field_account_move_line_select_purchase_line_wizard__move_line_quantity
+#, fuzzy
 msgid ""
 "The optional quantity expressed by this line, eg: number of product sold. "
 "The quantity is not a legal requirement but is very useful for some reports."
 msgstr ""
+"A cantidade opcional expresada neste apunte, por exemplo: número de produtos "
+"vendidos. Esta cantidade non supón un requisito legal pero é útil para "
+"algúns informes."
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Total invoiced quantity is %(invoiced_qty)s; ordered quantity is "
 "%(ordered_qty)s."
 msgstr ""
+"A cantidade total facturada é %(invoiced_qty)s; a cantidade pedida é %"
+"(ordered_qty)s."
 
 #. module: account_edi_ubl_cii_purchase_match
 #. odoo-python
 #: code:addons/account_edi_ubl_cii_purchase_match/models/account_move_line.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Total invoiced quantity is %(invoiced_qty)s; received quantity is "
 "%(received_qty)s."
 msgstr ""
+"A cantidade total facturada é %(invoiced_qty)s; a cantidade recibida é %"
+"(received_qty)s."
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model,name:account_edi_ubl_cii_purchase_match.model_account_edi_xml_ubl_20
+#, fuzzy
 msgid "UBL 2.0"
-msgstr ""
+msgstr "UBL 2.0"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii_purchase_match.account_move_line_select_purchase_line_wizard_form_view
+#, fuzzy
 msgid "Unit Price"
-msgstr ""
+msgstr "Prezo unitario"
 
 #. module: account_edi_ubl_cii_purchase_match
 #: model:ir.model,name:account_edi_ubl_cii_purchase_match.model_account_move_line_select_purchase_line_wizard
+#, fuzzy
 msgid "account move line select purchase line wizard"
-msgstr ""
+msgstr "asistente de selección de liña de compra da liña de asento contable"
