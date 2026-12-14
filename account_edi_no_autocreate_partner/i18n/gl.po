@@ -6,52 +6,63 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 19:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_edi_no_autocreate_partner
 #: model:ir.model,name:account_edi_no_autocreate_partner.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: account_edi_no_autocreate_partner
 #: model:ir.model,name:account_edi_no_autocreate_partner.model_account_edi_format
+#, fuzzy
 msgid "EDI format"
-msgstr ""
+msgstr "Formato EDI"
 
 #. module: account_edi_no_autocreate_partner
 #: model:ir.model,name:account_edi_no_autocreate_partner.model_account_move
+#, fuzzy
 msgid "Journal Entry"
-msgstr ""
+msgstr "Asento contable"
 
 #. module: account_edi_no_autocreate_partner
 #. odoo-python
 #: code:addons/account_edi_no_autocreate_partner/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You cannot activate the fallback 'Partner Not Found' contact used for "
 "invoice imports."
 msgstr ""
+"Non pode activar o contacto alternativo «Partner Not Found» usado para as "
+"importacións de facturas."
 
 #. module: account_edi_no_autocreate_partner
 #. odoo-python
 #: code:addons/account_edi_no_autocreate_partner/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You cannot delete the fallback 'Partner Not Found' contact used for invoice "
 "imports."
 msgstr ""
+"Non pode eliminar o contacto alternativo «Partner Not Found» usado para as "
+"importacións de facturas."
 
 #. module: account_edi_no_autocreate_partner
 #. odoo-python
 #: code:addons/account_edi_no_autocreate_partner/models/account_move.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You must assign a proper vendor before posting this invoice. The fallback "
 "'Partner Not Found' partner cannot be used on posted moves."
 msgstr ""
+"Debe asignar un provedor axeitado antes de publicar esta factura. O contacto "
+"alternativo «Partner Not Found» non se pode usar en asentos publicados."
