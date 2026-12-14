@@ -6,56 +6,72 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 19:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model,name:account_edi_ubl_move_line_uom_and_packaging_unece.model_account_move_line
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model.fields,help:account_edi_ubl_move_line_uom_and_packaging_unece.field_account_move_line__ubl_unece_unit_code
+#, fuzzy
 msgid ""
 "Technical field storing the UNECE unit code from UBL import. Used during "
 "purchase reconciliation to identify the corresponding packaging when a "
 "purchase order line is manually selected."
 msgstr ""
+"Campo técnico que almacena o código de unidade UNECE da importación UBL. "
+"Úsase durante a conciliación de compras para identificar o envase "
+"correspondente cando se selecciona manualmente unha liña de pedido de compra."
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model.fields,help:account_edi_ubl_move_line_uom_and_packaging_unece.field_account_move_line__ubl_billed_quantity
+#, fuzzy
 msgid ""
 "Technical field storing the billed quantity from the UBL import. During "
 "purchase reconciliation, it allows restoring the original supplier quantity "
 "when the quantity has been altered by packaging selection."
 msgstr ""
+"Campo técnico que almacena a cantidade facturada da importación UBL. Durante "
+"a conciliación de compras, permite restaurar a cantidade orixinal do "
+"provedor cando a cantidade foi alterada pola selección de envase."
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model.fields,help:account_edi_ubl_move_line_uom_and_packaging_unece.field_account_move_line__ubl_price_unit
+#, fuzzy
 msgid "Technical field storing the unit price from the UBL import."
-msgstr ""
+msgstr "Campo técnico que almacena o prezo unitario da importación UBL."
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model,name:account_edi_ubl_move_line_uom_and_packaging_unece.model_account_edi_xml_ubl_20
+#, fuzzy
 msgid "UBL 2.0"
-msgstr ""
+msgstr "UBL 2.0"
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model.fields,field_description:account_edi_ubl_move_line_uom_and_packaging_unece.field_account_move_line__ubl_price_unit
+#, fuzzy
 msgid "UBL P.U"
-msgstr ""
+msgstr "Prezo unitario UBL"
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model.fields,field_description:account_edi_ubl_move_line_uom_and_packaging_unece.field_account_move_line__ubl_billed_quantity
+#, fuzzy
 msgid "Ubl Billed Quantity"
-msgstr ""
+msgstr "Cantidade facturada UBL"
 
 #. module: account_edi_ubl_move_line_uom_and_packaging_unece
 #: model:ir.model.fields,field_description:account_edi_ubl_move_line_uom_and_packaging_unece.field_account_move_line__ubl_unece_unit_code
+#, fuzzy
 msgid "Unece Unit Code"
-msgstr ""
+msgstr "Código de unidade UNECE"
