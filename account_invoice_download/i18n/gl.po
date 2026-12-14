@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 15:40+0000\n"
+"PO-Revision-Date: 2026-12-14 16:23+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_invoice_download
 #: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
@@ -82,8 +82,9 @@ msgstr "Configuración para a descarga de facturas de Provedores"
 
 #. module: account_invoice_download
 #: model:ir.model,name:account_invoice_download.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: account_invoice_download
 #: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__create_uid
@@ -126,9 +127,9 @@ msgstr "Mostrar Nome"
 #. module: account_invoice_download
 #. odoo-python
 #: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Download Bill '%s'"
-msgstr ""
+msgstr "Descargar factura de provedor '%s'"
 
 #. module: account_invoice_download
 #: model:ir.actions.act_window,name:account_invoice_download.account_invoice_download_config_action
@@ -161,8 +162,9 @@ msgstr "Descargar Cálculo Config"
 
 #. module: account_invoice_download
 #: model_terms:ir.ui.view,arch_db:account_invoice_download.view_partner_property_form
+#, fuzzy
 msgid "Download Config(s)"
-msgstr ""
+msgstr "Configuración(s) de descarga"
 
 #. module: account_invoice_download
 #: model:ir.model.fields,field_description:account_invoice_download.field_res_partner__download_config_ids
@@ -172,8 +174,9 @@ msgstr "Descargar Configuracións"
 
 #. module: account_invoice_download
 #: model_terms:ir.ui.view,arch_db:account_invoice_download.account_invoice_download_config_form
+#, fuzzy
 msgid "Download Every"
-msgstr ""
+msgstr "Descargar cada"
 
 #. module: account_invoice_download
 #: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__interval_type
@@ -199,11 +202,13 @@ msgstr "Descargar Data de Inicio"
 #. module: account_invoice_download
 #. odoo-python
 #: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Failed to create invoice. Error: %(error)s. (parsed_inv=%(parsed_inv)s "
 "import_config=%(import_config)s)"
 msgstr ""
+"Non se puido crear a factura. Erro: %(error)s. (parsed_inv=%(parsed_inv)s "
+"import_config=%(import_config)s)"
 
 #. module: account_invoice_download
 #. odoo-python
@@ -265,11 +270,13 @@ msgstr "Ids de Factura Str"
 #. module: account_invoice_download
 #. odoo-python
 #: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Invoice number '%(invoice_number)s' dated %(date)s created (ID "
 "%(invoice_id)d)."
 msgstr ""
+"Factura número '%(invoice_number)s' con data %(date)s creada (ID %"
+"(invoice_id)d)."
 
 #. module: account_invoice_download
 #: model:ir.model.fields,field_description:account_invoice_download.field_account_invoice_download_config__last_run
@@ -334,9 +341,9 @@ msgstr "Mensaxe"
 #. module: account_invoice_download
 #. odoo-python
 #: code:addons/account_invoice_download/wizard/account_invoice_download_credentials.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Missing Invoice Download Config."
-msgstr ""
+msgstr "Falta a configuración de descarga de facturas."
 
 #. module: account_invoice_download
 #: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_config__interval_type__months
@@ -401,11 +408,13 @@ msgstr "Executar Agora"
 #. module: account_invoice_download
 #. odoo-python
 #: code:addons/account_invoice_download/models/account_invoice_download_config.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Skipping invoice %(invoice)s dated %(date)s because it already exists in "
 "Odoo (ID %(invoice_id)s)."
 msgstr ""
+"Ómitese a factura %(invoice)s con data %(date)s porque xa existe en Odoo (ID "
+"%(invoice_id)s)."
 
 #. module: account_invoice_download
 #: model:ir.model.fields.selection,name:account_invoice_download.selection__account_invoice_download_log__result__success
@@ -435,8 +444,9 @@ msgstr ""
 
 #. module: account_invoice_download
 #: model:ir.ui.menu,name:account_invoice_download.account_invoice_download_root_menu
+#, fuzzy
 msgid "Vendor Bill Download"
-msgstr ""
+msgstr "Descarga de facturas de provedor"
 
 #. module: account_invoice_download
 #: model:ir.actions.server,name:account_invoice_download.account_invoice_download_cron_ir_actions_server
