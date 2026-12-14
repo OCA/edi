@@ -6,119 +6,131 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 19:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ", Position: %d"
-msgstr ""
+msgstr ", Posición: %d"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "<strong>Failed</strong> to extract the following field(s): %s."
-msgstr ""
+msgstr "<strong>Fallou</strong> a extracción dos seguintes campos: %s."
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.account_invoice_import_form
+#, fuzzy
 msgid ""
 "<strong>regular PDF</strong> file without any embedded XML file via a pre-"
 "configuration in Odoo for each partner."
 msgstr ""
+"ficheiro <strong>PDF normal</strong> sen ningún ficheiro XML incorporado "
+"mediante unha preconfiguración en Odoo para cada contacto."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_pages__all
+#, fuzzy
 msgid "All Pages"
-msgstr ""
+msgstr "Todas as páxinas"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Amount Setup"
-msgstr ""
+msgstr "Configuración dos importes"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Bad configuration"
-msgstr ""
+msgstr "Configuración incorrecta"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Cleanup Test Data"
-msgstr ""
+msgstr "Limpar datos de proba"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model,name:account_invoice_import_simple_pdf.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Could not get the decimal separator for partner '%s': the fields 'Language' "
 "and 'Decimal Separator' are both empty for this partner."
 msgstr ""
+"Non se puido obter o separador decimal do contacto '%s': os campos 'Idioma' "
+"e 'Separador decimal' están baleiros para este contacto."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__create_uid
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__create_date
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Current partner found"
-msgstr ""
+msgstr "Contacto actual atopado"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "DD MM YY"
-msgstr ""
+msgstr "DD MM AA"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "DD MM YYYY"
-msgstr ""
+msgstr "DD MM AAAA"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "DD Month YY"
-msgstr ""
+msgstr "DD Mes AA"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "DD Month YYYY"
-msgstr ""
+msgstr "DD Mes AAAA"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
@@ -126,841 +138,954 @@ msgstr ""
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_date_format
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_date_format
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
-#, python-format
+#, fuzzy, python-format
 msgid "Date Format"
-msgstr ""
+msgstr "Formato de data"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_date_separator
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_date_separator
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Date Separator"
-msgstr ""
+msgstr "Separador de data"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_decimal_separator
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_decimal_separator
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Decimal Separator"
-msgstr ""
+msgstr "Separador de decimais"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Decimal Separator:"
-msgstr ""
+msgstr "Separador de decimais:"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__display_name
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__date_due
+#, fuzzy
 msgid "Due Date"
-msgstr ""
+msgstr "Data de vencemento"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__date_end
+#, fuzzy
 msgid "End Date"
-msgstr ""
+msgstr "Data de finalización"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__end
-#, python-format
+#, fuzzy, python-format
 msgid "End String"
-msgstr ""
+msgstr "Cadea final"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Error message"
-msgstr ""
+msgstr "Mensaxe de erro"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Errors are in red."
-msgstr ""
+msgstr "Os erros están en vermello."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__extract_rule
+#, fuzzy
 msgid "Extract Rule"
-msgstr ""
+msgstr "Regra de extracción"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Extract Rule:"
-msgstr ""
+msgstr "Regra de extracción:"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__name
+#, fuzzy
 msgid "Field"
-msgstr ""
+msgstr "Campo"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Field Extraction Rules"
-msgstr ""
+msgstr "Regras de extracción de campos"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_field_ids
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_field_ids
+#, fuzzy
 msgid "Fields for PDF Invoice Import"
-msgstr ""
+msgstr "Campos para a importación de facturas PDF"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model,name:account_invoice_import_simple_pdf.model_account_invoice_import_simple_pdf_fields
+#, fuzzy
 msgid "Fields for Simple PDF invoice import"
-msgstr ""
+msgstr "Campos para a importación de facturas PDF simple"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__first
+#, fuzzy
 msgid "First"
-msgstr ""
+msgstr "Primeiro"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_pages__first
+#, fuzzy
 msgid "First Page Only"
-msgstr ""
+msgstr "Só a primeira páxina"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__fixed_char
+#, fuzzy
 msgid "Fixed Char"
-msgstr ""
+msgstr "Carácter fixo"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "For partner '%(partner_name)s', the decimal separator (%(decimal_sep)s) is "
 "the same as the thousand separator (%(thousand_sep)s). Keep in mind that, if"
 " not set explicitly, decimal and thousand separator are read from the "
 "language of the partner."
 msgstr ""
+"Para o cliente '%(partner_name)s', o separador decimal (%(decimal_sep)s) é o "
+"mesmo que o separador de milleiros (%(thousand_sep)s). Teña en conta que, se "
+"non se definen explicitamente, o separador decimal e o de milleiros léense a "
+"partir da lingua do cliente."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "For partner '%s', only one amount field is configured but it is not 'Amount "
 "Total'."
 msgstr ""
+"Para o cliente '%s', só está configurado un campo de importe, pero non é "
+"'Importe total'."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "For partner '%s', the decimal separator cannot be the same as the thousand "
 "separator."
 msgstr ""
+"Para o cliente '%s', o separador decimal non pode ser o mesmo que o "
+"separador de milleiros."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Found another partner:"
-msgstr ""
+msgstr "Atopouse outro cliente:"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Generate Default Extract Rules"
-msgstr ""
+msgstr "Xerar regras de extracción predeterminadas"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__id
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_keyword
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_users__simple_pdf_keyword
+#, fuzzy
 msgid ""
 "If empty, Odoo will use the VAT number to identify the partner. To match on "
 "several keywords, separate them with '|' (pipe)."
 msgstr ""
+"Se está baleiro, Odoo usará o NIF para identificar o cliente. Para buscar "
+"varias palabras clave, sepáreas con '|' (barra vertical)."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_currency_id
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_users__simple_pdf_currency_id
+#, fuzzy
 msgid "If empty, Odoo will use the company currency."
-msgstr ""
+msgstr "Se está baleiro, Odoo usará a moeda da empresa."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_decimal_separator
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_users__simple_pdf_decimal_separator
+#, fuzzy
 msgid ""
 "If empty, Odoo will use the decimal separator configured on the language of "
 "the partner."
 msgstr ""
+"Se está baleiro, Odoo usará o separador decimal configurado na lingua do "
+"cliente."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_thousand_separator
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_users__simple_pdf_thousand_separator
+#, fuzzy
 msgid ""
 "If empty, Odoo will use the thousand separator configured on the language of"
 " the partner."
 msgstr ""
+"Se está baleiro, Odoo usará o separador de milleiros configurado na lingua "
+"do cliente."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_date_format
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_users__simple_pdf_date_format
+#, fuzzy
 msgid ""
 "If the date format uses 'Month', check that the language is properly "
 "configured on the partner. 'Month' works both in full and short version "
 "('January' and 'Jan.')."
 msgstr ""
+"Se o formato de data usa 'Month', comprobe que a lingua está configurada "
+"correctamente no cliente. 'Month' funciona tanto en versión completa como "
+"abreviada ('January' e 'Jan.')."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_date_separator
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_res_users__simple_pdf_date_separator
+#, fuzzy
 msgid ""
 "If the date looks like 'Sep. 4, 2021', use 'space' as date separator (Odoo "
 "will ignore the dot and comma)."
 msgstr ""
+"Se a data ten o aspecto 'Sep. 4, 2021', use 'space' como separador de data "
+"(Odoo ignorará o punto e a coma)."
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Invoice Currency"
-msgstr ""
+msgstr "Moeda da factura"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__date
+#, fuzzy
 msgid "Invoice Date"
-msgstr ""
+msgstr "Data da factura"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_currency_id
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_currency_id
+#, fuzzy
 msgid "Invoice Import Currency"
-msgstr ""
+msgstr "Moeda para a importación de facturas"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_invoice_number_ids
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_invoice_number_ids
+#, fuzzy
 msgid "Invoice Import Number Format"
-msgstr ""
+msgstr "Formato numérico para a importación de facturas"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__invoice_number
+#, fuzzy
 msgid "Invoice Number"
-msgstr ""
+msgstr "Número de factura"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Invoice Number Format"
-msgstr ""
+msgstr "Formato do número de factura"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model,name:account_invoice_import_simple_pdf.model_account_invoice_import_simple_pdf_invoice_number
+#, fuzzy
 msgid "Invoice number format for Simple PDF invoice import"
-msgstr ""
+msgstr "Formato do número de factura para a importación de facturas PDF simple"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Keywords"
-msgstr ""
+msgstr "Palabras clave"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__last
+#, fuzzy
 msgid "Last"
-msgstr ""
+msgstr "Última"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields____last_update
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__write_uid
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__write_date
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__date_format
 #: model:ir.model.fields,help:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__date_separator
+#, fuzzy
 msgid ""
 "Leave empty if the format used is the same as the format defined in the "
 "global section."
 msgstr ""
+"Déixeo baleiro se o formato usado é o mesmo que o definido na sección global."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "MM DD YY"
-msgstr ""
+msgstr "MM DD YY"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "MM DD YYYY"
-msgstr ""
+msgstr "MM DD YYYY"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__max
+#, fuzzy
 msgid "Max"
-msgstr ""
+msgstr "Máx"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__occurrence_max
+#, fuzzy
 msgid "Maximum Occurence"
-msgstr ""
+msgstr "Ocorrencia máxima"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__min
+#, fuzzy
 msgid "Min"
-msgstr ""
+msgstr "Mínimo"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__occurrence_min
+#, fuzzy
 msgid "Minimum Occurence"
-msgstr ""
+msgstr "Ocorrencia mínima"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_invoice_number.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Missing fixed char."
-msgstr ""
+msgstr "Falta o carácter fixo."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Missing invoice number format configuration on partner '%s'."
-msgstr ""
+msgstr "Falta a configuración do formato do número de factura no cliente '%s'."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Missing parse method for field '%s'. This should never happen."
 msgstr ""
+"Falta o método de análise para o campo '%s'. Isto non debería ocorrer nunca."
 
 #. module: account_invoice_import_simple_pdf
 #: model:product.template,name:account_invoice_import_simple_pdf.mobile_phone_product_template
+#, fuzzy
 msgid "Mobile phone"
-msgstr ""
+msgstr "Teléfono móbil"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Month DD YY"
-msgstr ""
+msgstr "Month DD YY"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Month DD YYYY"
-msgstr ""
+msgstr "Month DD YYYY"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "No date format configured on partner '%(partner_name)s' nor on the field "
 "'%(field_name)s'."
 msgstr ""
+"Non se configurou ningún formato de data nin no cliente '%(partner_name)s' "
+"nin no campo '%(field_name)s'."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "No date separator configured on partner '%(partner_name)s' nor on the field "
 "'%(field_name)s'."
 msgstr ""
+"Non se configurou ningún separador de data nin no cliente '%(partner_name)s' "
+"nin no campo '%(field_name)s'."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "No partner found."
-msgstr ""
+msgstr "Non se atopou ningún cliente."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "No text to cut, maybe because start string was the very end of the document"
 msgstr ""
+"Non hai texto que cortar, quizais porque a cadea inicial era o final mesmo "
+"do documento"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "No valid data extracted for field '%s'."
-msgstr ""
+msgstr "Non se extraeron datos válidos para o campo '%s'."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "None"
-msgstr ""
+msgstr "Ningún"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Odoo could not extract the text from the PDF invoice with the method %s. "
 "Refer to the Odoo server logs for more technical information about the cause"
 " of the failure."
 msgstr ""
+"Odoo non puido extraer o texto da factura PDF co método %s. Consulte os "
+"rexistros do servidor de Odoo para obter máis información técnica sobre a "
+"causa do fallo."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Odoo could not extract the text from the PDF invoice. Refer to the Odoo "
 "server logs for more technical information about the cause of the failure."
 msgstr ""
+"Odoo non puido extraer o texto da factura PDF. Consulte os rexistros do "
+"servidor de Odoo para obter máis información técnica sobre a causa do fallo."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Ordered List"
-msgstr ""
+msgstr "Lista ordenada"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_pages
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_pages
+#, fuzzy
 msgid "Page Analysis"
-msgstr ""
+msgstr "Análise da páxina"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Partner '%(partner_name)s' is configured with an extract rule "
 "'%(extract_rule)s' with position %(position)s for field '%(field_name)s' but"
 " the list of extracted valid data only has %(entries_count)s entries."
 msgstr ""
+"A empresa '%(partner_name)s' está configurada cunha regra de extracción '%"
+"(extract_rule)s' coa posición %(position)s para o campo '%(field_name)s', "
+"pero a lista de datos válidos extraídos só ten %(entries_count)s entradas."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__position
+#, fuzzy
 msgid "Position"
-msgstr ""
+msgstr "Posición"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Raw List"
-msgstr ""
+msgstr "Lista bruta"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Regular Expression"
-msgstr ""
+msgstr "Expresión regular"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Result:"
-msgstr ""
+msgstr "Resultado:"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Run Test"
-msgstr ""
+msgstr "Executar proba"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Searching Partner"
-msgstr ""
+msgstr "Busca da empresa"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__sequence
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Simple PDF Configuration (useless for structured invoices)"
-msgstr ""
+msgstr "Configuración do PDF simple (inútil para facturas estruturadas)"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Simple PDF import error on invoice '%(filename)s': %(err)s"
-msgstr ""
+msgstr "Erro de importación do PDF simple na factura '%(filename)s': %(err)s"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Simple PDF import error: %s"
-msgstr ""
+msgstr "Erro de importación do PDF simple: %s"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Simple PDF import: could not find Vendor."
-msgstr ""
+msgstr "Importación do PDF simple: non se puido atopar o provedor."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_keyword
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_keyword
+#, fuzzy
 msgid "Simple Pdf Keyword"
-msgstr ""
+msgstr "Palabra clave do PDF simple"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__date_format
+#, fuzzy
 msgid "Specific Date Format"
-msgstr ""
+msgstr "Formato de data específico"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__date_separator
+#, fuzzy
 msgid "Specific Date Separator"
-msgstr ""
+msgstr "Separador de data específico"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__position_end
+#, fuzzy
 msgid "Specific Position from End"
-msgstr ""
+msgstr "Posición específica desde o final"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__position_max
+#, fuzzy
 msgid "Specific Position from Max"
-msgstr ""
+msgstr "Posición específica desde o máximo"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__position_min
+#, fuzzy
 msgid "Specific Position from Min"
-msgstr ""
+msgstr "Posición específica desde o mínimo"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__extract_rule__position_start
+#, fuzzy
 msgid "Specific Position from Start"
-msgstr ""
+msgstr "Posición específica desde o inicio"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__regexp
+#, fuzzy
 msgid "Specific Regular Expression"
-msgstr ""
+msgstr "Expresión regular específica"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__date_start
+#, fuzzy
 msgid "Start Date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__start
-#, python-format
+#, fuzzy, python-format
 msgid "Start String"
-msgstr ""
+msgstr "Cadea de inicio"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "String '%s' not found"
-msgstr ""
+msgstr "Cadea '%s' non atopada"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Successful cut on '%s'"
-msgstr ""
+msgstr "Corte correcto en '%s'"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Successful match on %(count)s keywords (%(keywords)s)"
-msgstr ""
+msgstr "Coincidencia correcta en %(count)s palabras clave (%(keywords)s)"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Successful match on %(label)s '%(value)s'"
-msgstr ""
+msgstr "Coincidencia correcta en %(label)s '%(value)s'"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "System Parameter 'invoice_import_simple_pdf.pdf2txt' has an invalid value "
 "'%s'."
 msgstr ""
+"O parámetro do sistema 'invoice_import_simple_pdf.pdf2txt' ten un valor non "
+"válido '%s'."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__amount_tax
+#, fuzzy
 msgid "Tax Amount"
-msgstr ""
+msgstr "Cota"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Test Date:"
-msgstr ""
+msgstr "Data da proba:"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Test File"
-msgstr ""
+msgstr "Ficheiro de proba"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_test_file
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_test_file
+#, fuzzy
 msgid "Test PDF Invoice File"
-msgstr ""
+msgstr "Ficheiro de proba da factura PDF"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_test_filename
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_test_filename
+#, fuzzy
 msgid "Test PDF Invoice Filename"
-msgstr ""
+msgstr "Nome do ficheiro de proba da factura PDF"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_test_results
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_test_results
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Test Results"
-msgstr ""
+msgstr "Resultados da proba"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_test_raw_text
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_test_raw_text
+#, fuzzy
 msgid "Test Text Extraction"
-msgstr ""
+msgstr "Proba de extracción de texto"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Text Extraction from PDF"
-msgstr ""
+msgstr "Extracción de texto do PDF"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Text extraction system parameter:"
-msgstr ""
+msgstr "Parámetro do sistema de extracción de texto:"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Text extraction tool used:"
-msgstr ""
+msgstr "Ferramenta de extracción de texto utilizada:"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_invoice_number.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The maximum occurence (%(occurrence_max)s) must be equal to or above the "
 "minimum occurence (%(occurrence_min)s)."
 msgstr ""
+"A aparición máxima (%(occurrence_max)s) debe ser igual ou superior á "
+"aparición mínima (%(occurrence_min)s)."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.constraint,message:account_invoice_import_simple_pdf.constraint_account_invoice_import_simple_pdf_invoice_number_occurrence_max_positive
+#, fuzzy
 msgid "The maximum occurence must be strictly positive."
-msgstr ""
+msgstr "A aparición máxima debe ser estritamente positiva."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.constraint,message:account_invoice_import_simple_pdf.constraint_account_invoice_import_simple_pdf_invoice_number_occurrence_min_positive
+#, fuzzy
 msgid "The minimum occurence must be strictly positive."
-msgstr ""
+msgstr "A aparición mínima debe ser estritamente positiva."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.constraint,message:account_invoice_import_simple_pdf.constraint_account_invoice_import_simple_pdf_fields_position_specific_positive
+#, fuzzy
 msgid "The position must be strictly positive."
-msgstr ""
+msgstr "A posición debe ser estritamente positiva."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.constraint,message:account_invoice_import_simple_pdf.constraint_account_invoice_import_simple_pdf_fields_partner_field_unique
+#, fuzzy
 msgid "There is already an entry for that field."
-msgstr ""
+msgstr "Xa existe unha entrada para ese campo."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "There is no amount field configured for partner '%s'."
-msgstr ""
+msgstr "Non hai ningún campo de importe configurado para a empresa '%s'."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_partner__simple_pdf_thousand_separator
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_res_users__simple_pdf_thousand_separator
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Thousand Separator"
-msgstr ""
+msgstr "Separador de miles"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Thousand Separator:"
-msgstr ""
+msgstr "Separador de miles:"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__amount_total
+#, fuzzy
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__string_type
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__account_invoice_import_simple_pdf_fields__name__amount_untaxed
+#, fuzzy
 msgid "Untaxed Amount"
-msgstr ""
+msgstr "Base impoñible"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/wizard/account_invoice_import.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "VAT number"
-msgstr ""
+msgstr "NIF"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Valid-data Filtered List"
-msgstr ""
+msgstr "Lista filtrada de datos válidos"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_fields__partner_id
 #: model:ir.model.fields,field_description:account_invoice_import_simple_pdf.field_account_invoice_import_simple_pdf_invoice_number__partner_id
+#, fuzzy
 msgid "Vendor"
-msgstr ""
+msgstr "Provedor"
 
 #. module: account_invoice_import_simple_pdf
 #: model_terms:ir.ui.view,arch_db:account_invoice_import_simple_pdf.view_partner_property_form
+#, fuzzy
 msgid "Vendor Bills Import"
-msgstr ""
+msgstr "Importación de facturas de provedor"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model,name:account_invoice_import_simple_pdf.model_account_invoice_import
+#, fuzzy
 msgid "Wizard to import supplier invoices/refunds"
-msgstr ""
+msgstr "Asistente para importar facturas de provedor/rectificativas"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "YYYY MM DD"
-msgstr ""
+msgstr "YYYY MM DD"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/account_invoice_import_simple_pdf_fields.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "You must set a Specific Regular Expression on the 'Description' field."
-msgstr ""
+msgstr "Debe definir unha expresión regular específica no campo 'Descrición'."
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "You must upload a test PDF invoice."
-msgstr ""
+msgstr "Debe subir unha factura PDF de proba."
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_thousand_separator__apostrophe
+#, fuzzy
 msgid "apostrophe"
-msgstr ""
+msgstr "apóstrofo"
 
 #. module: account_invoice_import_simple_pdf
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_decimal_separator__comma
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_thousand_separator__comma
+#, fuzzy
 msgid "comma"
-msgstr ""
+msgstr "coma"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "dash"
-msgstr ""
+msgstr "correr"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_decimal_separator__dot
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_thousand_separator__dot
-#, python-format
+#, fuzzy, python-format
 msgid "dot"
-msgstr ""
+msgstr "punto"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_thousand_separator__none
-#, python-format
+#, fuzzy, python-format
 msgid "none"
-msgstr ""
+msgstr "ningún"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
 #: model:ir.model.fields.selection,name:account_invoice_import_simple_pdf.selection__res_partner__simple_pdf_thousand_separator__space
-#, python-format
+#, fuzzy, python-format
 msgid "space"
-msgstr ""
+msgstr "espazo"
 
 #. module: account_invoice_import_simple_pdf
 #. odoo-python
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
 #: code:addons/account_invoice_import_simple_pdf/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "unknown"
-msgstr ""
+msgstr "descoñecido"
