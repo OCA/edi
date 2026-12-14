@@ -31,6 +31,17 @@ class TestExportAcountInvoice(CommonCase):
         self.invoice_1.log_success_sending_invoice()
         self.assertEqual(len(self.invoice_1.activity_ids), 0)
 
+    def test_log_error_note_is_html(self):
+        values = {
+            "job_id": "13:123:123",
+            "error_type": "UserError",
+            "transmit_method_name": "SendMethod",
+        }
+        self.invoice_1.log_error_sending_invoice(values)
+        note = self.invoice_1.activity_ids[0].note
+        self.assertIn("<p>An error of type UserError occured.</p>", note)
+        self.assertNotIn("&lt;", note)
+
     def test_get_file_description(self):
         res = self.invoice_1._get_file_for_transmission_method()
         self.assertTrue(res["file"])
