@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:47+0000\n"
+"PO-Revision-Date: 2026-12-14 16:23+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_order_import
 #. odoo-python
@@ -113,13 +113,15 @@ msgstr "Tipo de documento"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "Error Message"
-msgstr ""
+msgstr "Mensaxe de erro"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "Errors lines on Import:"
-msgstr ""
+msgstr "Liñas con erros na importación:"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__order_filename
@@ -151,9 +153,12 @@ msgstr ""
 
 #. module: sale_order_import
 #: model:ir.model.fields,help:sale_order_import.field_sale_order_import__skip_error_lines
+#, fuzzy
 msgid ""
 "Ignore and push all error lines to the chatter when importing if enabled."
 msgstr ""
+"Ignorar e enviar todas as liñas con erros ao chatter durante a importación, "
+"se está activado."
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__state__import
@@ -269,8 +274,9 @@ msgstr "Dirección de envío"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__skip_error_lines
+#, fuzzy
 msgid "Skip Error Lines"
-msgstr ""
+msgstr "Omitir liñas con erros"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
@@ -450,8 +456,9 @@ msgstr ""
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "Values"
-msgstr ""
+msgstr "Valores"
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__import_type__xml
@@ -467,11 +474,13 @@ msgstr "Debe seleccionar un orzamento para actualizalo."
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid ""
 "format (UBL), you should install the module <em>sale_order_import_ubl</em>."
-msgstr "(UBL), debe instalar o módulo <em>sae_order_import_ubl</em>."
+msgstr "(UBL), debe instalar o módulo <em>sale_order_import_ubl</em>."
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "line(s)"
-msgstr ""
+msgstr "liña(s)"
