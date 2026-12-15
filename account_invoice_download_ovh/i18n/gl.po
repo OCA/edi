@@ -6,357 +6,452 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__application_key
+#, fuzzy
 msgid "Application Key"
-msgstr ""
+msgstr "Clave da aplicación"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__application_secret
+#, fuzzy
 msgid "Application Secret"
-msgstr ""
+msgstr "Secreto da aplicación"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__application_url
+#, fuzzy
 msgid "Application URL"
-msgstr ""
+msgstr "URL da aplicación"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_account_invoice_download_config__backend
+#, fuzzy
 msgid "Backend"
-msgstr ""
+msgstr "Backend"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: account_invoice_download_ovh
 #. odoo-python
 #: code:addons/account_invoice_download_ovh/models/account_invoice_download_config.py:0
+#, fuzzy
 msgid ""
 "Cannot connect to the OVH API with endpoint '%(endpoint)s'. The error "
 "message is: '%(error)s'."
 msgstr ""
+"Non se pode conectar á API de OVH co punto final '%(endpoint)s'. A mensaxe "
+"de erro é: '%(error)s'."
 
 #. module: account_invoice_download_ovh
 #: model:ir.model,name:account_invoice_download_ovh.model_account_invoice_download_config
+#, fuzzy
 msgid "Configuration for the download of Supplier Invoices"
-msgstr ""
+msgstr "Configuración para a descarga de facturas de provedores"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "Connect to the <b>Application URL</b> below. A web page will prompt you to "
 "enter:"
 msgstr ""
+"Conéctese á <b>URL da aplicación</b> que aparece a continuación. Unha páxina "
+"web pediralle que introduza:"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "Connect to the <b>Validation URL</b> below. A web page will prompt you to "
 "enter:"
 msgstr ""
+"Conéctese á <b>URL de validación</b> que aparece a continuación. Unha páxina "
+"web pediralle que introduza:"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__consumer_key
+#, fuzzy
 msgid "Consumer Key"
-msgstr ""
+msgstr "Clave de consumidor"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__download_config_id
+#, fuzzy
 msgid "Download Config"
-msgstr ""
+msgstr "Configuración de descarga"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__endpoint
+#, fuzzy
 msgid "Endpoint"
-msgstr ""
+msgstr "Punto final"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "Finish"
-msgstr ""
+msgstr "Finalizar"
 
 #. module: account_invoice_download_ovh
 #: model:ir.actions.act_window,name:account_invoice_download_ovh.ovh_api_credentials_action
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.account_invoice_download_config_form
+#, fuzzy
 msgid "Generate OVH API Credentials"
-msgstr ""
+msgstr "Xerar credenciais da API de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model,name:account_invoice_download_ovh.model_ovh_api_credentials
+#, fuzzy
 msgid "Generate OVH API credentials"
-msgstr ""
+msgstr "Xerar credenciais da API de OVH"
 
 #. module: account_invoice_download_ovh
 #. odoo-python
 #: code:addons/account_invoice_download_ovh/wizard/ovh_api_credentials.py:0
+#, fuzzy
 msgid ""
 "Go to the Validation URL, enter the required information and validate, then "
 "check the option to attest that you did it."
 msgstr ""
+"Vaia á URL de validación, introduza a información necesaria e valide; a "
+"continuación, marque a opción para dar fe de que o fixo."
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields.selection,name:account_invoice_download_ovh.selection__account_invoice_download_config__backend__ovh
+#, fuzzy
 msgid "OVH"
-msgstr ""
+msgstr "OVH"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "OVH API"
-msgstr ""
+msgstr "API de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_account_invoice_download_config__ovh_application_key
+#, fuzzy
 msgid "OVH Application Key"
-msgstr ""
+msgstr "Clave da aplicación de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_account_invoice_download_config__ovh_application_secret
+#, fuzzy
 msgid "OVH Application Secret"
-msgstr ""
+msgstr "Secreto da aplicación de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_account_invoice_download_config__ovh_consumer_key
+#, fuzzy
 msgid "OVH Consumer Key"
-msgstr ""
+msgstr "Clave de consumidor de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_dedicated_server_product_product_template
+#, fuzzy
 msgid "OVH Dedicated Server"
-msgstr ""
+msgstr "Servidor dedicado de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_domain_product_product_template
+#, fuzzy
 msgid "OVH Domain Name"
-msgstr ""
+msgstr "Nome de dominio de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_account_invoice_download_config__ovh_endpoint
+#, fuzzy
 msgid "OVH Endpoint"
-msgstr ""
+msgstr "Punto final de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_ip_product_product_template
+#, fuzzy
 msgid "OVH IPs"
-msgstr ""
+msgstr "IPs de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_license_product_product_template
+#, fuzzy
 msgid "OVH Licence"
-msgstr ""
+msgstr "Licenza de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_loyalty_point_product_product_template
+#, fuzzy
 msgid "OVH Loyalty Points"
-msgstr ""
+msgstr "Puntos de fidelidade de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_sdsl_product_product_template
+#, fuzzy
 msgid "OVH SDSL"
-msgstr ""
+msgstr "SDSL de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_sms_product_product_template
+#, fuzzy
 msgid "OVH SMS service"
-msgstr ""
+msgstr "Servizo de SMS de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_shared_hosting_product_product_template
+#, fuzzy
 msgid "OVH Shared Hosting"
-msgstr ""
+msgstr "Aloxamento compartido de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_telephony_product_product_template
+#, fuzzy
 msgid "OVH Telephony"
-msgstr ""
+msgstr "Telefonía de OVH"
 
 #. module: account_invoice_download_ovh
 #: model:product.template,name:account_invoice_download_ovh.ovh_telephony_options_product_product_template
+#, fuzzy
 msgid "OVH Telephony Options"
-msgstr ""
+msgstr "Opcións de telefonía de OVH"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "Select your OVH API endpoint below."
-msgstr ""
+msgstr "Seleccione a continuación o punto final da API de OVH."
 
 #. module: account_invoice_download_ovh
 #. odoo-python
 #: code:addons/account_invoice_download_ovh/models/account_invoice_download_config.py:0
+#, fuzzy
 msgid ""
 "Skipping OVH invoice %(invoice_number)s dated %(date)s because it is a "
 "special pre-paid invoice."
 msgstr ""
+"Omitindo a factura de OVH %(invoice_number)s con data %(date)s porque é unha "
+"factura prepagada especial."
 
 #. module: account_invoice_download_ovh
 #. odoo-python
 #: code:addons/account_invoice_download_ovh/models/account_invoice_download_config.py:0
+#, fuzzy
 msgid ""
 "Skipping OVH invoice %(invoice_number)s dated %(date)s because the amount is"
 " 0"
 msgstr ""
+"Omitindo a factura de OVH %(invoice_number)s con data %(date)s porque o "
+"importe é 0"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields.selection,name:account_invoice_download_ovh.selection__ovh_api_credentials__state__step1
+#, fuzzy
 msgid "Step1"
-msgstr ""
+msgstr "Paso 1"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields.selection,name:account_invoice_download_ovh.selection__ovh_api_credentials__state__step2
+#, fuzzy
 msgid "Step2"
-msgstr ""
+msgstr "Paso 2"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields.selection,name:account_invoice_download_ovh.selection__ovh_api_credentials__state__step3
+#, fuzzy
 msgid "Step3"
-msgstr ""
+msgstr "Paso 3"
 
 #. module: account_invoice_download_ovh
 #. odoo-python
 #: code:addons/account_invoice_download_ovh/wizard/ovh_api_credentials.py:0
+#, fuzzy
 msgid ""
 "The endpoint, the application key and the application secret must be set "
 "before validation."
 msgstr ""
+"O punto final, a clave da aplicación e o secreto da aplicación deben "
+"establecerse antes da validación."
 
 #. module: account_invoice_download_ovh
 #. odoo-python
 #: code:addons/account_invoice_download_ovh/wizard/ovh_api_credentials.py:0
+#, fuzzy
 msgid "The request to generate the consumer key failed."
-msgstr ""
+msgstr "A solicitude para xerar a clave de consumidor fallou."
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "Then click on the button <i>Create keys</i> and it will display a new Web "
 "page with the <b>Application Key</b> and the <b>Application Secret</b>. "
 "Copy-paste the 2 fields below."
 msgstr ""
+"A continuación, prema no botón <i>Crear claves</i> e amosarase unha nova "
+"páxina web coa <b>Clave da aplicación</b> e o <b>Secreto da aplicación</b>. "
+"Copie e pegue os 2 campos seguintes."
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "Then click on the button <i>Log in</i>. If it worked, check the box "
 "<i>Validation URL Done</i> below and click on the <i>Finish</i> button. Odoo"
 " will update the invoice download configuration with all the parameters that"
 " are needed to connect to the"
 msgstr ""
+"A continuación, prema no botón <i>Iniciar sesión</i>. Se funcionou, marque a "
+"caixa <i>URL de validación realizada</i> a continuación e prema no botón <i>"
+"Finalizar</i>. Odoo actualizará a configuración de descarga de facturas con "
+"todos os parámetros necesarios para conectarse á"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "This wizard will assist you in the generation of the 3 parameters that you "
 "need to use the"
 msgstr ""
+"Este asistente axudaralle na xeración dos 3 parámetros que precisa para "
+"utilizar a"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "Validate"
-msgstr ""
+msgstr "Validar"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__validation_url
+#, fuzzy
 msgid "Validation URL"
-msgstr ""
+msgstr "URL de validación"
 
 #. module: account_invoice_download_ovh
 #: model:ir.model.fields,field_description:account_invoice_download_ovh.field_ovh_api_credentials__validation_url_ok
+#, fuzzy
 msgid "Validation URL Done"
-msgstr ""
+msgstr "URL de validación realizada"
 
 #. module: account_invoice_download_ovh
 #. odoo-python
 #: code:addons/account_invoice_download_ovh/models/account_invoice_download_config.py:0
+#, fuzzy
 msgid "You must set all the OVH parameters."
-msgstr ""
+msgstr "Debe establecer todos os parámetros de OVH."
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "an <i>Application description</i> (you can enter <i>Odoo Invoice auto-"
 "download</i> for example)."
 msgstr ""
+"unha <i>Descrición da aplicación</i> (pode introducir <i>descarga automática "
+"de facturas de Odoo</i> por exemplo)."
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "an <i>Application name</i> (you can enter <i>OdooAccounting</i> for "
 "example),"
 msgstr ""
+"un <i>Nome da aplicación</i> (pode introducir <i>OdooAccounting</i> por "
+"exemplo),"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "the <b>Application Key</b>,"
-msgstr ""
+msgstr "a <b>Clave de aplicación</b>,"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "the <b>Application Secret</b>,"
-msgstr ""
+msgstr "o <b>Segredo de aplicación</b>,"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "the <b>Consumer Key</b>."
-msgstr ""
+msgstr "a <b>Clave de consumidor</b>."
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid ""
 "the <i>Validity</i>: if this access is for production use, select "
 "<i>Unlimited</i>."
 msgstr ""
+"a <i>Validez</i>: se este acceso é para uso en produción, seleccione <i>"
+"Ilimitado</i>."
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "the corresponding password,"
-msgstr ""
+msgstr "o contrasinal correspondente,"
 
 #. module: account_invoice_download_ovh
 #: model_terms:ir.ui.view,arch_db:account_invoice_download_ovh.ovh_api_credentials_form
+#, fuzzy
 msgid "your OVH account ID (i.e. login) or email address,"
 msgstr ""
+"o seu ID de conta de OVH (é dicir, o identificador de acceso) ou o enderezo "
+"de correo electrónico,"
