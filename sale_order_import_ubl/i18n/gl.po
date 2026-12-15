@@ -6,60 +6,72 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_order_import_ubl
 #: model:product.template,description_sale:sale_order_import_ubl.product_beeswax_product_template
+#, fuzzy
 msgid "Acme beeswax"
-msgstr ""
+msgstr "Cera de abellas Acme"
 
 #. module: sale_order_import_ubl
 #: model:product.template,name:sale_order_import_ubl.product_beeswax_product_template
+#, fuzzy
 msgid "Beeswax"
-msgstr ""
+msgstr "Cera de abellas"
 
 #. module: sale_order_import_ubl
 #: model:product.pricelist,name:sale_order_import_ubl.dkk_pricelist
+#, fuzzy
 msgid "DKK pricelist"
-msgstr ""
+msgstr "Tarifa DKK"
 
 #. module: sale_order_import_ubl
 #: model:product.template,name:sale_order_import_ubl.product_red_paint_product_template
+#, fuzzy
 msgid "Falu Rödfärg"
-msgstr ""
+msgstr "Color vermello Falú"
 
 #. module: sale_order_import_ubl
 #: model:product.pricelist,name:sale_order_import_ubl.gbp_pricelist
+#, fuzzy
 msgid "IYT pricelist"
-msgstr ""
+msgstr "Tarifa IYT"
 
 #. module: sale_order_import_ubl
 #: model:product.template,name:sale_order_import_ubl.product_pencil_product_template
+#, fuzzy
 msgid "Pensel 20 mm"
-msgstr ""
+msgstr "Pensel 20 mm"
 
 #. module: sale_order_import_ubl
 #: model:product.template,description_sale:sale_order_import_ubl.product_red_paint_product_template
+#, fuzzy
 msgid "Red paint"
-msgstr ""
+msgstr "Pintura vermella"
 
 #. module: sale_order_import_ubl
 #: model:product.pricelist,name:sale_order_import_ubl.sek_pricelist
+#, fuzzy
 msgid "SEK pricelist"
-msgstr ""
+msgstr "Tarifa SEK"
 
 #. module: sale_order_import_ubl
 #: model:ir.model,name:sale_order_import_ubl.model_sale_order_import
+#, fuzzy
 msgid "Sale Order Import from Files"
-msgstr ""
+msgstr "Importación de pedidos de venda desde ficheiros"
 
 #. module: sale_order_import_ubl
 #: model:product.template,description_sale:sale_order_import_ubl.product_pencil_product_template
+#, fuzzy
 msgid "Very good pencils for red paint"
-msgstr ""
+msgstr "Lapis moi bos para pintura vermella"
