@@ -6,431 +6,540 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/models/sale.py:0
 #: code:addons/sale_order_import/tests/test_sale_order.py:0
+#, fuzzy
 msgid " Amount w/o tax: %(amount)s %(currency)s"
-msgstr ""
+msgstr " Importe sen impostos: %(amount)s %(currency)s"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "%(orders)s new order line(s) created: %(label)s"
-msgstr ""
+msgstr "%(orders)s liñas de pedido novas creadas: %(label)s"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "%(orders)s order line(s) deleted: %(label)s"
-msgstr ""
+msgstr "%(orders)s liñas de pedido eliminadas: %(label)s"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "An order of customer '%(partner)s' with reference '%(ref)s' already exists: "
 "%(name)s (state: %(state)s)"
 msgstr ""
+"Xa existe un pedido do cliente '%(partner)s' coa referencia '%(ref)s': %"
+"(name)s (estado: %(state)s)"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__price_source
+#, fuzzy
 msgid "Apply Prices From"
-msgstr ""
+msgstr "Aplicar prezos desde"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__commercial_partner_id
+#, fuzzy
 msgid "Commercial Entity"
-msgstr ""
+msgstr "Entidade comercial"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__confirm_order
+#, fuzzy
 msgid "Confirm Order"
-msgstr ""
+msgstr "Confirmar pedido"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__create_missing_invoice_partner
+#, fuzzy
 msgid "Create Missing Invoice Partner"
-msgstr ""
+msgstr "Crear o contacto de facturación que falta"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__create_missing_shipping_partner
+#, fuzzy
 msgid "Create Missing Shipping Partner"
-msgstr ""
+msgstr "Crear o contacto de envío que falta"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid "Create New"
-msgstr ""
+msgstr "Crear novo"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "Created automatically via file import (%s)."
-msgstr ""
+msgstr "Creado automaticamente mediante a importación de ficheiros (%s)."
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "Created invoice partner '%s'"
-msgstr ""
+msgstr "Creouse o contacto de facturación '%s'"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "Created shipping partner '%s'"
-msgstr ""
+msgstr "Creouse o contacto de envío '%s'"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__partner_id
+#, fuzzy
 msgid "Customer"
-msgstr ""
+msgstr "Cliente"
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__price_source__order
+#, fuzzy
 msgid "Customer Order"
-msgstr ""
+msgstr "Pedido do cliente"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__doc_type
+#, fuzzy
 msgid "Document Type"
-msgstr ""
+msgstr "Tipo de documento"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "Error Message"
-msgstr ""
+msgstr "Mensaxe de erro"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "Errors lines on Import:"
-msgstr ""
+msgstr "Liñas con erros na importación:"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__order_filename
+#, fuzzy
 msgid "Filename"
-msgstr ""
+msgstr "Nome do ficheiro"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid ""
 "If it is a PDF file, Odoo will try to find an XML file in the attachments of"
 " the PDF file and then use this XML file to create the quotation."
 msgstr ""
+"Se é un ficheiro PDF, Odoo tratará de atopar un ficheiro XML nos anexos do "
+"ficheiro PDF e despois usará este ficheiro XML para crear o orzamento."
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid ""
 "If it is an XML file, Odoo will parse it if the module that adds support for"
 " this XML format is installed. For the"
 msgstr ""
+"Se é un ficheiro XML, Odoo analizarao se o módulo que engade soporte para "
+"este formato XML está instalado. Para os ficheiros"
 
 #. module: sale_order_import
 #: model:ir.model.fields,help:sale_order_import.field_sale_order_import__skip_error_lines
+#, fuzzy
 msgid ""
 "Ignore and push all error lines to the chatter when importing if enabled."
 msgstr ""
+"Ignorar e enviar todas as liñas con erros ao chatter durante a importación, "
+"se está activado."
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__state__import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid "Import"
-msgstr ""
+msgstr "Importar"
 
 #. module: sale_order_import
 #: model:ir.actions.act_window,name:sale_order_import.sale_order_import_action
 #: model:ir.ui.menu,name:sale_order_import.sale_order_import_menu
+#, fuzzy
 msgid "Import RFQ or Order"
-msgstr ""
+msgstr "Importar solicitude de orzamento ou pedido"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid "Import Sale Orders"
-msgstr ""
+msgstr "Importar pedidos de venda"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__import_type
+#, fuzzy
 msgid "Import Type"
-msgstr ""
+msgstr "Tipo de importación"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "No data provided"
-msgstr ""
+msgstr "Non se facilitaron datos"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "No price is defined in the file. Please double check file or select "
 "Pricelist as the source for prices."
 msgstr ""
+"Non se definiu ningún prezo no ficheiro. Comprobe o ficheiro ou seleccione "
+"Tarifa como fonte de prezos."
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__import_type__pdf
+#, fuzzy
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "Please select a valid import type before importing!"
-msgstr ""
+msgstr "Seleccione un tipo de importación válido antes de importar!"
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__price_source__pricelist
+#, fuzzy
 msgid "Pricelist"
-msgstr ""
+msgstr "Tarifa"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__sale_id
+#, fuzzy
 msgid "Quotation to Update"
-msgstr ""
+msgstr "Orzamento para actualizar"
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__doc_type__rfq
+#, fuzzy
 msgid "Request For Quotation"
-msgstr ""
+msgstr "Solicitude de orzamento"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__order_file
+#, fuzzy
 msgid "Request for Quotation or Order"
-msgstr ""
+msgstr "Solicitude de orzamento ou pedido"
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__doc_type__order
+#, fuzzy
 msgid "Sale Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: sale_order_import
 #: model:ir.model,name:sale_order_import.model_sale_order_import
+#, fuzzy
 msgid "Sale Order Import from Files"
-msgstr ""
+msgstr "Importación de pedidos de venda desde ficheiros"
 
 #. module: sale_order_import
 #: model:ir.model,name:sale_order_import.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: sale_order_import
 #: model:ir.model.fields,help:sale_order_import.field_sale_order_import__import_type
+#, fuzzy
 msgid "Select a type which you want to import"
-msgstr ""
+msgstr "Seleccione o tipo que desexa importar"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__partner_shipping_id
+#, fuzzy
 msgid "Shipping Address"
-msgstr ""
+msgstr "Enderezo de envío"
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__skip_error_lines
+#, fuzzy
 msgid "Skip Error Lines"
-msgstr ""
+msgstr "Omitir liñas con erros"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid ""
 "Some quotations have been found for this customer ; one of them may "
 "correspond to the order or RFQ that you are importing. You can either select"
 " an existing quotation to update or create a new one."
 msgstr ""
+"Atopáronse algúns orzamentos para este cliente; un deles pode corresponder "
+"ao pedido ou solicitude de orzamento que está a importar. Pode seleccionar "
+"un orzamento existente para actualizalo ou crear un novo."
 
 #. module: sale_order_import
 #: model:ir.model.fields,field_description:sale_order_import.field_sale_order_import__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "The currency of the imported order (%(old)s) is different from the currency "
 "of the existing order (%(new)s)"
 msgstr ""
+"A divisa do pedido importado (%(old)s) é diferente da divisa do pedido "
+"existente (%(new)s)"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "The customer '%(name)s' has a pricelist '%(pricelist)s' but the currency of "
 "this order is '%(currency)s'."
 msgstr ""
+"O cliente '%(name)s' ten unha tarifa '%(pricelist)s' pero a divisa deste "
+"pedido é '%(currency)s'."
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "The quantity has been updated on the order line with product '%(product)s' "
 "from %(qty0)s to %(qty1)s %(uom)s"
 msgstr ""
+"Actualizouse a cantidade na liña do pedido co produto '%(product)s' de %"
+"(qty0)s a %(qty1)s %(uom)s"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "The unit price has been updated on the order line with product '%(product)s'"
 " from %(old)s to %(new)s %(currency)s"
 msgstr ""
+"Actualizouse o prezo unitario na liña do pedido co produto '%(product)s' de %"
+"(old)s a %(new)s %(currency)s"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "There are no embedded XML file in this PDF file."
-msgstr ""
+msgstr "Non hai ningún ficheiro XML incorporado neste ficheiro PDF."
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "This Import Type is not supported. Did you install the module to support "
 "this type?"
 msgstr ""
+"Este tipo de importación non está admitido. Instalou o módulo para admitir "
+"este tipo?"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "This XML file is not XML-compliant"
-msgstr ""
+msgstr "Este ficheiro XML non é compatible co formato XML"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "This file '%(filename)s' is not recognized as a %(type)s file. Please check "
 "the file and its extension."
 msgstr ""
+"Este ficheiro '%(filename)s' non se recoñece como un ficheiro %(type)s. "
+"Comprobe o ficheiro e a súa extensión."
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "This file '%s' is not recognised as a XML nor PDF file. Please check the "
 "file and it's extension."
 msgstr ""
+"Este ficheiro '%s' non se recoñece como ficheiro XML nin PDF. Comprobe o "
+"ficheiro e a súa extensión."
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "This order doesn't have any line !"
-msgstr ""
+msgstr "Este pedido non ten ningunha liña!"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "This quotation has been updated automatically via the import of file %s"
 msgstr ""
+"Este orzamento actualizouse automaticamente mediante a importación do "
+"ficheiro %s"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid ""
 "This type of XML RFQ/order is not supported. Did you install the module to "
 "support this XML format?"
 msgstr ""
+"Este tipo de solicitude de orzamento/pedido XML non é compatible. Instalou o "
+"módulo para admitir este formato XML?"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid "Universal Business Language"
-msgstr ""
+msgstr "Linguaxe Comercial Universal"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "Unsupported file format"
-msgstr ""
+msgstr "Formato de ficheiro non soportado"
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__state__update
+#, fuzzy
 msgid "Update"
-msgstr ""
+msgstr "Actualizar"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid "Update Existing"
-msgstr ""
+msgstr "Actualizar existente"
 
 #. module: sale_order_import
 #: model:ir.model.fields,help:sale_order_import.field_sale_order_import__order_file
+#, fuzzy
 msgid ""
 "Upload a Request for Quotation or an Order file. Supported formats: XML and "
 "PDF (PDF with an embeded XML file)."
 msgstr ""
+"Subir unha solicitude de orzamento ou un ficheiro de pedido. Formatos "
+"admitidos: XML e PDF (PDF cun ficheiro XML incorporado)."
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid ""
 "Upload below the customer order or request for quotation as XML or PDF file."
 " When you click on the Import button:"
 msgstr ""
+"Subir a continuación o pedido do cliente ou a solicitude de orzamento como "
+"ficheiro XML ou PDF. Ao facer clic no botón Importar:"
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "Values"
-msgstr ""
+msgstr "Valores"
 
 #. module: sale_order_import
 #: model:ir.model.fields.selection,name:sale_order_import.selection__sale_order_import__import_type__xml
+#, fuzzy
 msgid "XML"
-msgstr ""
+msgstr "XML"
 
 #. module: sale_order_import
 #. odoo-python
 #: code:addons/sale_order_import/wizard/sale_order_import.py:0
+#, fuzzy
 msgid "You must select a quotation to update."
-msgstr ""
+msgstr "Debe seleccionar un orzamento para actualizalo."
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.sale_order_import_form
+#, fuzzy
 msgid ""
 "format (UBL), you should install the module <em>sale_order_import_ubl</em>."
-msgstr ""
+msgstr "(UBL), debe instalar o módulo <em>sale_order_import_ubl</em>."
 
 #. module: sale_order_import
 #: model_terms:ir.ui.view,arch_db:sale_order_import.skip_error_lines_message
+#, fuzzy
 msgid "line(s)"
-msgstr ""
+msgstr "liña(s)"
