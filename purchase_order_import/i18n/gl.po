@@ -6,534 +6,706 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid "%d new order line(s) created: %s"
-msgstr ""
+msgstr "%d liña(s) de pedido novas creadas: %s"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid "%d order line(s) are not in the imported quotation: %s"
-msgstr ""
+msgstr "%d liña(s) de pedido non están no orzamento importado: %s"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "%s items should be delivered into a next delivery."
-msgstr ""
+msgstr "%s artigos deberían entregarse nunha próxima entrega."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__create_uid
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__create_date
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,help:purchase_order_import.field_purchase_order__supplier_ack_received_on
+#, fuzzy
 msgid ""
 "Date and time of the acknowledgement by the supplier. This field is filled "
 "by Odoo when processing a OrderResponse document."
 msgstr ""
+"Data e hora do acuse de recibo do provedor. Este campo éncheo Odoo ao "
+"procesar un documento OrderResponse."
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__display_name
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__quote_filename
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__filename
+#, fuzzy
 msgid "Filename"
-msgstr ""
+msgstr "Nome do ficheiro"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__id
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "If it is a PDF file, Odoo will try to find an XML file in the attachments of"
 " the PDF file and then use this XML file."
 msgstr ""
+"Se é un ficheiro PDF, Odoo tratará de atopar un ficheiro XML nos anexos do "
+"ficheiro PDF e despois usará ese ficheiro XML."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "If it is an XML file, Odoo will parse it if the module that adds support for this XML format is installed.\n"
 "                                For the"
 msgstr ""
+"Se é un ficheiro XML, Odoo analizarao se está instalado o módulo que engade "
+"compatibilidade con este formato XML.\n"
+"                                Para o"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "Import OrderResponse File from Supplier"
-msgstr ""
+msgstr "Importar ficheiro OrderResponse do provedor"
 
 #. module: purchase_order_import
 #: model:ir.actions.act_window,name:purchase_order_import.purchase_order_import_action
+#, fuzzy
 msgid "Import Purchase Quotation"
-msgstr ""
+msgstr "Importar orzamento de compra"
 
 #. module: purchase_order_import
 #: model:ir.actions.act_window,name:purchase_order_import.purchase_order_response_import_action
+#, fuzzy
 msgid "Import Purchase Response"
-msgstr ""
+msgstr "Importar resposta de compra"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_form
+#, fuzzy
 msgid "Import Quotation File"
-msgstr ""
+msgstr "Importar ficheiro de orzamento"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid "Import Quotations Files from Suppliers"
-msgstr ""
+msgstr "Importar ficheiros de orzamentos de provedores"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "Import document"
-msgstr ""
+msgstr "Importar documento"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__write_uid
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__write_date
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "Missing document file"
-msgstr ""
+msgstr "Falta un ficheiro de documento"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "Missing document filename"
-msgstr ""
+msgstr "Falta o nome de ficheiro do documento"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid "Missing quote file"
-msgstr ""
+msgstr "Falta o ficheiro de orzamento"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid "Missing quote filename"
-msgstr ""
+msgstr "Falta o nome de ficheiro do orzamento"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "More than one move found for PO line.\n"
 "Move IDs: %s\n"
 "Line Info: %s"
 msgstr ""
+"Atopouse máis dun movemento para a liña do pedido de compra.\n"
+"ID dos movementos: %s\n"
+"Información da liña: %s"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "No backorder planned by the supplier."
-msgstr ""
+msgstr "O provedor non planificou ningunha entrega pendente."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "No purchase order found for name %s."
-msgstr ""
+msgstr "Non se atopou ningún pedido de compra co nome %s."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "PO cancelled by the supplier."
-msgstr ""
+msgstr "Pedido de compra cancelado polo provedor."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "PO confirmed by the supplier."
-msgstr ""
+msgstr "Pedido de compra confirmado polo provedor."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "PO confirmed with amendment by the supplier."
-msgstr ""
+msgstr "Pedido de compra confirmado con modificación polo provedor."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "Possible line amendments:"
-msgstr ""
+msgstr "Posibles modificacións de liñas:"
 
 #. module: purchase_order_import
 #: model:ir.model.fields.selection,name:purchase_order_import.selection__purchase_order_import__update_option__price
+#, fuzzy
 msgid "Price"
-msgstr ""
+msgstr "Prezo"
 
 #. module: purchase_order_import
 #: model:ir.model.fields.selection,name:purchase_order_import.selection__purchase_order_import__update_option__all
+#, fuzzy
 msgid "Price and Quantity"
-msgstr ""
+msgstr "Prezo e cantidade"
 
 #. module: purchase_order_import
 #: model:ir.model,name:purchase_order_import.model_purchase_order
+#, fuzzy
 msgid "Purchase Order"
-msgstr ""
+msgstr "Pedido de compra"
 
 #. module: purchase_order_import
 #: model:ir.model,name:purchase_order_import.model_purchase_order_import
+#, fuzzy
 msgid "Purchase Order Import from Files"
-msgstr ""
+msgstr "Importación de pedidos de compra desde ficheiros"
 
 #. module: purchase_order_import
 #: model:ir.model,name:purchase_order_import.model_purchase_order_response_import
+#, fuzzy
 msgid "Purchase Order Response Import from Files"
-msgstr ""
+msgstr "Importación de respostas de pedidos de compra desde ficheiros"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__purchase_id
+#, fuzzy
 msgid "RFQ to Update"
-msgstr ""
+msgstr "Solicitude de orzamento a actualizar"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "Some operations have already started! Please validate or reset operations on"
 " picking %s to ensure delivery slip to be computed."
 msgstr ""
+"Algunhas operacións xa comezaron! Valide ou restableza as operacións do "
+"traslado %s para asegurar que se calcule o albará de entrega."
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order__supplier_ack_received_on
+#, fuzzy
 msgid "Supplier Acknowledgement Date"
-msgstr ""
+msgstr "Data de confirmación do provedor"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "The currency of the imported OrderResponse (%s) is different from the "
 "currency of the purchase order (%s)."
 msgstr ""
+"A moeda da resposta de pedido importada (%s) é distinta da moeda do pedido "
+"de compra (%s)."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid ""
 "The currency of the imported quotation (%s) is different from the currency "
 "of the RFQ (%s)"
 msgstr ""
+"A moeda do orzamento importado (%s) é distinta da moeda da solicitude de "
+"orzamento (%s)"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid ""
 "The incoterm has been updated from %s to %s upon import of the quotation "
 "file '%s'"
 msgstr ""
+"O incoterm actualizouse de %s a %s ao importar o ficheiro de orzamento '%s'"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "The order line is accepted with change: the picking operation is modified\n"
 "                                (split to stock move). If a backorder qty is provided, a backorder is created.\n"
 "                                Otherwise, the stock move for the missing quantities is cancelled."
 msgstr ""
+"A liña do pedido acéptase con cambios: modifícase a operación do traslado\n"
+"                                (divídese en movementos de existencias). Se "
+"se indica unha cantidade de entrega pendente, créase unha entrega pendente.\n"
+"                                En caso contrario, cancélase o movemento de "
+"existencias das cantidades que faltan."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "The order line is refused: The picking operation is cancelled"
-msgstr ""
+msgstr "Réxase a liña do pedido: cancélase a operación do traslado"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid ""
 "The quantity has been updated on the RFQ line with product '%s' from %s to "
 "%s %s."
 msgstr ""
+"Actualizouse a cantidade na liña da solicitude de orzamento co produto '%s' "
+"de %s a %s %s."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "The supplier of the imported OrderResponse (%s) is different from the "
 "supplier of the purchase order (%s)."
 msgstr ""
+"O provedor da resposta de pedido importada (%s) é distinto do provedor do "
+"pedido de compra (%s)."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid ""
 "The supplier of the imported quotation (%s) is different from the supplier "
 "of the RFQ (%s)."
 msgstr ""
+"O provedor do orzamento importado (%s) é distinto do provedor da solicitude "
+"de orzamento (%s)."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid ""
 "The unit price has been updated on the RFQ line with product '%s' from %s to"
 " %s %s."
 msgstr ""
+"Actualizouse o prezo unitario na liña da solicitude de orzamento co produto "
+"'%s' de %s a %s %s."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid "Then, Odoo will compare the imported quotation and the current RFQ:"
 msgstr ""
+"A continuación, Odoo comparará o orzamento importado coa solicitude de "
+"orzamento actual:"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "Then, Odoo will process the related purchase order as follows:"
 msgstr ""
+"A continuación, Odoo procesará o pedido de compra correspondente do seguinte "
+"xeito:"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "There are no embedded XML file in this PDF file."
-msgstr ""
+msgstr "Non hai ningún ficheiro XML incorporado neste ficheiro PDF."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid ""
 "This RFQ has been updated automatically via the import of quotation file %s"
 msgstr ""
+"Esta solicitude de orzamento actualizouse automaticamente mediante a "
+"importación do ficheiro de orzamento %s"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "This XML file is not XML-compliant"
-msgstr ""
+msgstr "Este ficheiro XML non é compatible co formato XML"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "This file '%s' is not recognised as XML nor PDF file. Please check the file "
 "and it's extension."
 msgstr ""
+"Este ficheiro '%s' non se recoñece como ficheiro XML nin PDF. Comprobe o "
+"ficheiro e a súa extensión."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "This purchase order has been updated automatically via the import of "
 "OrderResponse file %s."
 msgstr ""
+"Este pedido de compra actualizouse automaticamente mediante a importación do "
+"ficheiro de resposta de pedido %s."
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid "This quotation doesn't have any line !"
-msgstr ""
+msgstr "Este orzamento non ten ningunha liña!"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "This type of XML Order Document is not supported. Did you install the module"
 " to support this XML format?"
 msgstr ""
+"Este tipo de documento de pedido XML non é compatible. Instalou o módulo "
+"para admitir este formato XML?"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "This type of XML Order Response is not supported. Did you install the module"
 " to support this XML format?"
 msgstr ""
+"Este tipo de resposta de pedido XML non é compatible. Instalou o módulo para "
+"admitir este formato XML?"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid ""
 "This type of XML quotation is not supported. Did you install the module to "
 "support this XML format?"
 msgstr ""
+"Este tipo de orzamento XML non é compatible. Instalou o módulo para admitir "
+"este formato XML?"
 
 #. module: purchase_order_import
 #: model:ir.ui.menu,name:purchase_order_import.purchase_order_response_import_importer_menu
+#, fuzzy
 msgid "UBL OrderResponse Importer"
-msgstr ""
+msgstr "Importador de OrderResponse UBL"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid ""
 "Unable to conditionally confirm the purchase order. \n"
 "Line IDS into the parsed document differs from the expected list of order line ids: \n"
 " received: %s\n"
 "expected: %s\n"
 msgstr ""
+"Non foi posible confirmar o pedido de compra de forma condicional. \n"
+"Os ID de liña do documento analizado difiren da lista esperada de ID de "
+"liñas do pedido: \n"
+" recibidos: %s\n"
+"esperados: %s\n"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "Universal Business Language"
-msgstr ""
+msgstr "Linguaxe Comercial Universal"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_response_import.py:0
+#, fuzzy
 msgid "Unknown status '%s'."
-msgstr ""
+msgstr "Estado descoñecido '%s'."
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__update_option
+#, fuzzy
 msgid "Update Option"
-msgstr ""
+msgstr "Opción de actualización"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid "Update RFQ"
-msgstr ""
+msgstr "Actualizar solicitude de orzamento"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,help:purchase_order_import.field_purchase_order_import__quote_file
+#, fuzzy
 msgid ""
 "Upload a quotation file that you received from your supplier. Supported "
 "formats: XML and PDF (PDF with an embeded XML file)."
 msgstr ""
+"Subir un ficheiro de orzamento que recibise do seu provedor. Formatos "
+"admitidos: XML e PDF (PDF cun ficheiro XML incorporado)."
 
 #. module: purchase_order_import
 #: model:ir.model.fields,help:purchase_order_import.field_purchase_order_response_import__document
+#, fuzzy
 msgid ""
 "Upload an Order response file that you received from your supplier. "
 "Supported formats: XML and PDF (PDF with an embeded XML file)."
 msgstr ""
+"Subir un ficheiro de resposta de pedido que recibise do seu provedor. "
+"Formatos admitidos: XML e PDF (PDF cun ficheiro XML incorporado)."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "Upload below the OrderResponse you received from your supplier.\n"
 "                            When you click on the import button:"
 msgstr ""
+"Suba a continuación o OrderResponse que recibiu do seu provedor.\n"
+"                            Ao premer no botón de importación:"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid ""
 "Upload below the quotation that you received from your supplier for this RFQ as XML or PDF file.\n"
 "                            When you click on the Update RFQ button:"
 msgstr ""
+"Suba a continuación o orzamento que recibiu do seu provedor para esta "
+"solicitude de orzamento como ficheiro XML ou PDF.\n"
+"                            Ao premer no botón Actualizar solicitude de "
+"orzamento:"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_response_import__document
+#, fuzzy
 msgid "XML or PDF Order response"
-msgstr ""
+msgstr "Resposta de pedido XML ou PDF"
 
 #. module: purchase_order_import
 #: model:ir.model.fields,field_description:purchase_order_import.field_purchase_order_import__quote_file
+#, fuzzy
 msgid "XML or PDF Quotation"
-msgstr ""
+msgstr "Orzamento XML ou PDF"
 
 #. module: purchase_order_import
 #. odoo-python
 #: code:addons/purchase_order_import/wizard/purchase_order_import.py:0
+#, fuzzy
 msgid "You must select a quotation to update."
-msgstr ""
+msgstr "Debe seleccionar un orzamento para actualizalo."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid ""
 "for lines that are present both in the imported quotation and in the RFQ,\n"
 "                                Odoo will update the unit prices (and also the quantities, depending on the chosen option)"
 msgstr ""
+"para as liñas presentes tanto no orzamento importado coma na solicitude de "
+"orzamento,\n"
+"                                Odoo actualizará os prezos unitarios (e "
+"tamén as cantidades, segundo a opción escollida)"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "for lines that are present both in the imported quotation and in the RFQ, Odoo will update\n"
 "                                the unit prices (and also the quantities, depending on the chosen option)"
 msgstr ""
+"para as liñas presentes tanto no orzamento importado coma na solicitude de "
+"orzamento, Odoo actualizará\n"
+"                                os prezos unitarios (e tamén as cantidades, "
+"segundo a opción escollida)"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid ""
 "for the lines that are present only in the RFQ,\n"
 "                                Odoo will put a warning message in the chatter (it won't delete them automatically)"
 msgstr ""
+"para as liñas presentes só na solicitude de orzamento,\n"
+"                                Odoo poñerá unha mensaxe de advertencia no "
+"chatter (non as eliminará automaticamente)"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid ""
 "for the lines that are present only in the quotation (shipping costs for example),\n"
 "                                Odoo will add them to the RFQ"
 msgstr ""
+"para as liñas presentes só no orzamento (por exemplo, gastos de envío),\n"
+"                                Odoo engadiraas á solicitude de orzamento"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "format (UBL),\n"
 "                                you should install the module <em>order_response_import_ubl</em>."
 msgstr ""
+"formato (UBL),\n"
+"                                debe instalar o módulo <em>"
+"order_response_import_ubl</em>."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_import_form
+#, fuzzy
 msgid ""
 "format (UBL),\n"
 "                                you should install the module <em>purchase_order_import_ubl</em>."
 msgstr ""
+"formato (UBL),\n"
+"                                debe instalar o módulo <em>"
+"purchase_order_import_ubl</em>."
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "if the status code is Accepted: confirm the PO and create the picking"
 msgstr ""
+"se o código de estado é Aceptado: confirmar o pedido de compra e crear o "
+"albará"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "if the status code is Conditionally accepted: confirm the PO and create the picking and\n"
 "                                update the picking operations according to the amendments specified into the document"
 msgstr ""
+"se o código de estado é Aceptado condicionalmente: confirmar o pedido de "
+"compra e crear o albará e\n"
+"                                actualizar as operacións do albará segundo "
+"as modificacións especificadas no documento"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid "if the status code is Rejected: cancel the PO"
-msgstr ""
+msgstr "se o código de estado é Rexeitado: cancelar o pedido de compra"
 
 #. module: purchase_order_import
 #: model_terms:ir.ui.view,arch_db:purchase_order_import.purchase_order_response_import_form
+#, fuzzy
 msgid ""
 "if the status code is acknowledgement: update the acknowledge datetime on "
 "the PO"
 msgstr ""
+"se o código de estado é acuse de recibo: actualizar a data e hora de acuse "
+"no pedido de compra"
