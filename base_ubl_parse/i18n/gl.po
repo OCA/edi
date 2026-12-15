@@ -6,23 +6,29 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_ubl_parse
 #: model:ir.model,name:base_ubl_parse.model_base_ubl
+#, fuzzy
 msgid "Common methods to generate and parse UBL XML files"
-msgstr ""
+msgstr "Métodos habituais para xerar e analizar ficheiros XML UBL"
 
 #. module: base_ubl_parse
 #. odoo-python
 #: code:addons/base_ubl_parse/models/ubl.py:0
+#, fuzzy
 msgid ""
 "The UBL XML file does not contain the version for validating the content "
 "according to the schema."
 msgstr ""
+"O ficheiro UBL XML non contén a versión para validar o contido segundo o "
+"esquema."
