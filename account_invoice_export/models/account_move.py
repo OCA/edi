@@ -2,6 +2,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html)
 
 import requests
+from markupsafe import Markup
 
 import odoo
 from odoo import fields, models
@@ -153,10 +154,10 @@ class AccountMove(models.Model):
         error_log = values.get("error_detail")
         if not error_log:
             error_log = self.env._(
-                "An error of type %(error_type)s occured.",
+                "An error of type %(error_type)s occurred.",
                 error_type=values.get("error_type"),
             )
-        activity.note += f"<div class='mt16'><p>{error_log}</p></div>"
+        activity.note += Markup("<div class='mt16'><p>%s</p></div>") % error_log
 
     def log_success_sending_invoice(self):
         """Log success sending invoice and clear existing exception, if any."""
@@ -166,7 +167,7 @@ class AccountMove(models.Model):
         )
         self.message_post(
             body=self.env._(
-                "Invoice successfuly sent to %(transmit_method)s",
+                "Invoice successfully sent to %(transmit_method)s",
                 transmit_method=self.transmit_method_id.name,
             )
         )
