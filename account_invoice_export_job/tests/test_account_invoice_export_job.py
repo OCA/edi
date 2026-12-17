@@ -6,7 +6,7 @@ from unittest.mock import MagicMock, patch
 from odoo.tests import tagged
 
 from odoo.addons.account_invoice_export.tests.common import CommonCase
-from odoo.addons.queue_job.tests.common import mock_with_delay
+from odoo.addons.queue_job.tests.common import mock_with_delay, trap_jobs
 
 
 @tagged("post_install", "-at_install")
@@ -31,3 +31,18 @@ class TestExportAcountInvoiceJob(CommonCase):
             method = getattr(delayable, method_name)
             self.assertEqual(method.call_count, 1)
             self.assertEqual(delay_kwargs["description"], "Export eBill to HttpPost")
+
+    @patch("odoo.addons.account_invoice_export.models.account_move.requests.post")
+    def test_queued_export_completes(self, mock_post):
+        """Export only when the queued job runs, not on the button call."""
+        mock_post.return_value.status_code = 200
+        mock_post.return_value.text = "Invoice Sent Successfully"
+        with trap_jobs() as trap:
+            self.invoice_1.export_invoice()
+            trap.assert_jobs_count(1, only=self.invoice_1._job_export_invoice)
+            self.assertFalse(self.invoice_1.invoice_exported)
+            mock_post.assert_not_called()
+            trap.perform_enqueued_jobs()
+        mock_post.assert_called_once()
+        self.assertTrue(self.invoice_1.invoice_exported)
+        self.assertTrue(self.invoice_1.invoice_export_confirmed)
