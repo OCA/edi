@@ -154,7 +154,7 @@ class AccountMove(models.Model):
         error_log = values.get("error_detail")
         if not error_log:
             error_log = self.env._(
-                "An error of type %(error_type)s occured.",
+                "An error of type %(error_type)s occurred.",
                 error_type=values.get("error_type"),
             )
         activity.note += Markup("<div class='mt16'><p>%s</p></div>") % error_log
@@ -167,7 +167,7 @@ class AccountMove(models.Model):
         )
         self.message_post(
             body=self.env._(
-                "Invoice successfuly sent to %(transmit_method)s",
+                "Invoice successfully sent to %(transmit_method)s",
                 transmit_method=self.transmit_method_id.name,
             )
         )

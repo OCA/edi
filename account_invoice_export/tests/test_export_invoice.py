@@ -39,7 +39,7 @@ class TestExportAcountInvoice(CommonCase):
         }
         self.invoice_1.log_error_sending_invoice(values)
         note = self.invoice_1.activity_ids[0].note
-        self.assertIn("<p>An error of type UserError occured.</p>", note)
+        self.assertIn("<p>An error of type UserError occurred.</p>", note)
         self.assertNotIn("&lt;", note)
 
     def test_get_file_description(self):
@@ -64,7 +64,7 @@ class TestExportAcountInvoice(CommonCase):
         self.assertTrue(self.invoice_1.invoice_export_confirmed)
         last_message = str(self.invoice_1.message_ids[-1].body)
         self.assertIn(
-            "<p>Invoice successfuly sent to HttpPost</p>",
+            "<p>Invoice successfully sent to HttpPost</p>",
             last_message,
         )
 
