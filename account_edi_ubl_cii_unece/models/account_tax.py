@@ -94,53 +94,17 @@ class AccountTax(models.Model):
             if tax.unece_type_code != "VAT":
                 tax.ubl_cii_tax_category_code = False
 
-    @api.constrains(
-        "type_tax_use",
-        "active",
-        "unece_type_code",
-        "amount_type",
-        "ubl_cii_tax_category_code",
-        "ubl_cii_tax_exemption_reason_code",
-        "ubl_cii_tax_exemption_reason",
-    )
+    @api.constrains("unece_type_code", "amount_type")
     def _check_unece_config(self):
         for tax in self:
-            if tax.unece_type_code == "VAT":
-                if tax.amount_type != "percent":
-                    raise ValidationError(
-                        self.env._(
-                            "Tax '%s' has UNECE Type 'VAT' so its "
-                            "Tax Computation should be 'Percentage'.",
-                            tax.display_name,
-                        )
+            if tax.unece_type_code == "VAT" and tax.amount_type != "percent":
+                raise ValidationError(
+                    self.env._(
+                        "Tax '%s' has UNECE Type 'VAT' so its "
+                        "Tax Computation should be 'Percentage'.",
+                        tax.display_name,
                     )
-                if tax.type_tax_use == "sale" and tax.active:
-                    if not tax.ubl_cii_tax_category_code:
-                        raise ValidationError(
-                            self.env._(
-                                "On sale VAT tax '%s' you must set a "
-                                "Tax Category Code.",
-                                tax.display_name,
-                            )
-                        )
-                    if (
-                        tax.ubl_cii_requires_exemption_reason
-                        and not tax.ubl_cii_tax_exemption_reason_code
-                        and not tax.ubl_cii_tax_exemption_reason
-                    ):
-                        raise ValidationError(
-                            self.env._(
-                                "On sale VAT tax '%(tax)s' that has Tax Category Code "
-                                "'%(unece_categ)s', you must set a "
-                                "Tax Exemption Reason Code or a Tax Exemption Reason.",
-                                tax=tax.display_name,
-                                unece_categ=dict(
-                                    self._fields[
-                                        "ubl_cii_tax_category_code"
-                                    ]._description_selection(self.env)
-                                ).get(tax.ubl_cii_tax_category_code),
-                            )
-                        )
+                )
 
     @api.model
     def _get_unece_code_from_tax_exigibility(self, tax_exigibility):
