@@ -145,3 +145,19 @@ class TestBaseImportPdfByTemplate(common.TransactionCase):
         wizard = self._create_wizard_base_import_pdf_upload(attachment)
         with self.assertRaises(UserError):
             wizard.action_process()  # name is a required field
+
+    def test_message_new_without_custom_values(self):
+        # The mail gateway calls message_new without custom_values (None) when it
+        # uses a fallback route, e.g. an incoming mail server set to create records
+        partner = self.env["res.partner"].message_new(
+            {
+                "subject": "Test message_new",
+                "from": "test-message-new@example.com",
+                "email_from": "test-message-new@example.com",
+                "to": "catchall@example.com",
+                "body": "<p>Test</p>",
+                "message_id": "<test-message-new@example.com>",
+                "attachments": [],
+            }
+        )
+        self.assertEqual(partner.name, "Test message_new")
