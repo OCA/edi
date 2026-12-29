@@ -38,6 +38,7 @@ class AccountMove(models.Model):
             if (
                 move.imported
                 and move.is_purchase_document()
+                and not move.currency_id.is_zero(move.import_check_total)
                 and move.currency_id.compare_amounts(
                     move.import_check_total, move.amount_total
                 )
