@@ -1737,7 +1737,7 @@ class AccountInvoiceImport(models.TransientModel):
             "move_id": iline.move_id.id,
             "display_type": "product",
             "account_id": iline.account_id.id,
-            "name": self.env._("Adjustment on %s") % iline.name,
+            "name": self.env._("Adjustment on %s", iline.name),
             "quantity": 1,
             "price_unit": diff_amount,
             "tax_ids": [Command.set(iline.tax_ids.ids)],
@@ -1954,7 +1954,6 @@ class AccountInvoiceImport(models.TransientModel):
                     subject=msg_dict.get("subject")
                     and html.escape(msg_dict["subject"]),
                 )
-                company = self.env
                 import_config = {
                     "company_id": company_id,
                     "email_from": msg_dict.get("email_from"),
